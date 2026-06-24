@@ -261,47 +261,44 @@
       {
         "token": "AI",
         "name": "AAAI China GBA Chapter",
-        "description": "AI community and Greater Bay Area knowledge network."
+        "description": "AI community network.",
+        "image": "aaai"
       },
       {
         "token": "NC",
         "name": "NovoChoice",
-        "description": "UCYX-built synthetic consumer AI for product, offer, positioning, and concept testing."
+        "description": "Synthetic consumer AI testing.",
+        "image": "novochoice"
       },
       {
-        "token": "HR",
+        "token": "GO",
+        "name": "GO",
+        "description": "Demand-first community drops.",
+        "image": "go"
+      },
+      {
+        "token": "DL",
         "name": "Deel",
-        "description": "Global hiring, contractor, payroll, and workforce infrastructure context."
+        "description": "Global hiring & payroll.",
+        "image": "deel"
       },
       {
-        "token": "ME",
+        "token": "AE",
         "name": "Analyticedge",
-        "description": "Analytics, attribution, and marketing effectiveness measurement context."
-      },
-      {
-        "token": "B2B",
-        "name": "Alibaba.com",
-        "description": "Cross-border commerce ecosystem connecting China supply with global buyers."
-      },
-      {
-        "token": "AC",
-        "name": "Accio Work",
-        "description": "AI agent workflow context for sourcing, operations, market research, and cross-border business tasks."
-      },
-      {
-        "token": "AA",
-        "name": "Apple Ads",
-        "description": "Apple advertising and app discovery channel context."
-      },
-      {
-        "token": "SP",
-        "name": "Shopify",
-        "description": "DTC commerce stack and branded storefront operations context."
+        "description": "Marketing measurement.",
+        "image": "analyticedge"
       },
       {
         "token": "AW",
-        "name": "Airwallex",
-        "description": "Cross-border payments, collections, and global account infrastructure context."
+        "name": "Accio Work",
+        "description": "AI sourcing agent.",
+        "image": "accio"
+      },
+      {
+        "token": "SH",
+        "name": "Shopify",
+        "description": "DTC commerce stack.",
+        "image": "shopify"
       }
     ],
     "cta": "Join the UCYX ecosystem network",
@@ -409,306 +406,828 @@
   "servicesMega": {
     "label": "Services menu",
     "eyebrow": "UCYX service stack",
-    "title": "Four connected services for market entry.",
-    "body": "Move from opportunity sensing to entry design, coordinated delivery, and ROI review without losing ownership between vendors.",
-    "servicesLabel": "What sits inside",
-    "serviceCta": "Open service",
-    "overviewCta": "View all services",
+    "title": "Five capabilities for market entry.",
+    "body": "Pre-launch sensing and design, entry push, and post-launch ROI review — across one accountable path.",
+    "stagesLabel": "Stages covered",
+    "capabilitiesLabel": "What sits inside",
+    "overviewCta": "View service overview",
     "diagnosticCta": "Book a diagnostic",
     "items": [
       {
-        "href": "/services/market-entry-strategy",
-        "verb": "Sense",
-        "title": "Market Entry Strategy",
-        "previewTitle": "Choose the first market with a sharper reason.",
-        "body": "Use NovoChoice and market signals to decide which market, category, and subcategory should be tested first.",
-        "brand": "NovoChoice",
-        "points": [
-          "Market Sensing",
-          "Category Opportunity Scan",
-          "First-Market Recommendation"
+        "href": "/services/novochoice",
+        "name": "NovoChoice",
+        "tag": "Pre-launch AI test",
+        "body": "Synthetic consumer AI pre-launch.",
+        "stages": ["Sense", "Design"],
+        "capabilities": [
+          "Market opportunity discovery",
+          "Concept & idea testing",
+          "Offer, price & pack testing",
+          "Claims & message testing",
+          "Launch readiness simulation"
         ]
       },
       {
-        "href": "/services/entry-design",
-        "verb": "Design",
-        "title": "Entry Design",
-        "previewTitle": "Test the offer and message before the spend gets real.",
-        "body": "Use NovoChoice to test product concepts, offers, positioning, survey logic, and first creative directions before spend.",
-        "brand": "NovoChoice",
-        "points": [
-          "Synthetic Consumer Test",
-          "Survey Design",
-          "Offer & Positioning Test"
+        "href": "/services/go",
+        "name": "GO",
+        "tag": "Demand-first Drop",
+        "body": "Demand-first community drops.",
+        "stages": ["Sense", "Design", "Enter", "Evaluate"],
+        "capabilities": [
+          "Demand Validation Sprint",
+          "Concept & Pre-Order Test",
+          "Drop Execution",
+          "Community Engagement Review"
         ]
       },
       {
-        "href": "/services/entry-delivery",
-        "verb": "Enter",
-        "title": "Entry Delivery",
-        "previewTitle": "Turn the entry plan into coordinated market motion.",
-        "body": "Coordinate the first market motion across media planning, channel development, and local organization.",
-        "token": "Media + Ops",
-        "points": [
-          "Media Planning",
-          "Channel Development",
-          "Local Organization"
+        "href": "/services/emerging-media",
+        "name": "Emerging Media Channel",
+        "tag": "Niche media buy",
+        "body": "Apple Search Ads + niche media.",
+        "stages": ["Enter"],
+        "capabilities": [
+          "Apple Search Ads",
+          "Cross-localization metadata",
+          "Keyword & creative test"
         ]
       },
       {
-        "href": "/services/entry-evaluation-roi",
-        "verb": "Evaluate",
-        "title": "Entry Evaluation & ROI",
-        "previewTitle": "Review what worked before scaling the next move.",
-        "body": "Use Marketing Mix Modeling and attribution review to understand which signals deserve more budget.",
-        "token": "MMM",
-        "points": [
+        "href": "/services/localization",
+        "name": "Localization",
+        "tag": "Local ops setup",
+        "body": "Deel EOR + local team.",
+        "stages": ["Enter"],
+        "capabilities": [
+          "Deel EOR setup",
+          "Local organization"
+        ]
+      },
+      {
+        "href": "/services/mmm",
+        "name": "MMM",
+        "tag": "ROI modeling",
+        "body": "Cross-channel ROI after launch.",
+        "stages": ["Evaluate"],
+        "capabilities": [
           "Marketing Mix Modeling",
-          "Attribution Review",
-          "ROI Optimization"
+          "ROI validation"
         ]
       }
-    ]
+    ],
+    "aiBlock": {
+      "kicker": "AI services",
+      "body": "The AI layer behind every service.",
+      "items": [
+        {
+          "name": "Accio Work",
+          "body": "Multi-agent ops workflows."
+        },
+        {
+          "name": "Organization AI Capability Training",
+          "body": "Prompt → multi-agent design."
+        },
+        {
+          "name": "FDE",
+          "body": "Embedded AI engineering."
+        }
+      ]
+    }
   },
   "servicesOverview": {
     "meta": {
-      "title": "UCYX Services | Full-stack Market Entry Support",
-      "description": "Explore UCYX services for Chinese brands entering global markets: market entry strategy, entry design, delivery, and ROI evaluation."
+      "title": "UCYX Services | Five Capabilities for Market Entry",
+      "description": "Explore UCYX services for Chinese brands entering global markets: NovoChoice pre-launch AI, GO community co-creation, emerging media channels, localization, and post-launch MMM."
     },
     "kicker": "Services",
-    "title": "A service stack for clearer market entry decisions.",
-    "intro": "UCYX organizes market entry as four connected moves. Each service page explains what the module answers, what UCYX can do, and what a brand team can expect to receive.",
+    "title": "Five capabilities, one market entry path.",
+    "intro": "UCYX organizes market entry as five capabilities across four stages — Sense, Design, Enter, and Evaluate. Each capability covers a different part of the path; together they form one accountable route from pre-launch decision to post-launch ROI validation.",
+    "stagesLabel": "Stages",
+    "servicesLabel": "Capabilities",
+    "matrixHeading": "Where each capability applies.",
+    "stageLabels": {
+      "sense": "Sense",
+      "design": "Design",
+      "enter": "Enter",
+      "evaluate": "Evaluate"
+    },
+    "stageDescriptions": {
+      "sense": "Find the right market, category, and concept first.",
+      "design": "Compare offer, claims, and visual before you lock them.",
+      "enter": "Place the entry push on the right channel with the right local operating layer.",
+      "evaluate": "Read the post-launch ROI before scaling the next move."
+    },
+    "matrix": {
+      "novochoice": {
+        "name": "NovoChoice",
+        "tag": "Pre-launch AI",
+        "stages": ["sense", "design"]
+      },
+      "go": {
+        "name": "GO",
+        "tag": "Community co-creation",
+        "stages": ["sense", "design", "enter", "evaluate"]
+      },
+      "emergingMedia": {
+        "name": "Emerging Media Channel",
+        "tag": "Enter only",
+        "stages": ["enter"]
+      },
+      "localization": {
+        "name": "Localization",
+        "tag": "Enter only",
+        "stages": ["enter"]
+      },
+      "mmm": {
+        "name": "MMM",
+        "tag": "Post-launch validation",
+        "stages": ["evaluate"]
+      }
+    },
     "primaryCta": "Book a Market Entry Diagnostic",
     "secondaryCta": "Back to the homepage path"
   },
   "servicePages": {
-    "marketEntryStrategy": {
+    "novochoice": {
       "meta": {
-        "title": "Market Entry Strategy | UCYX",
-        "description": "UCYX market entry strategy helps Chinese brands compare target markets, categories, and subcategories before the first entry test."
+        "title": "NovoChoice | Pre-launch Synthetic Consumer AI | UCYX",
+        "description": "NovoChoice uses synthetic consumer AI to help brand teams decide market, category, concept, offer, claims, visual, and launch readiness before market entry spend."
       },
-      "kicker": "Service 01",
-      "verb": "Sense",
-      "shortTitle": "Market Entry Strategy",
-      "title": "Decide where the first market entry test should happen.",
-      "intro": "UCYX helps brand teams compare target markets, categories, and subcategories before committing launch resources.",
-      "cardBody": "Clarify which market, category, and first test deserves attention.",
+      "kicker": "Service",
+      "shortTitle": "NovoChoice",
+      "title": "Decide the launch before the spend.",
+      "intro": "NovoChoice is the pre-launch decision service of the UCYX stack. Run synthetic consumers through market, concept, offer, claims, visual, and readiness — so the real spend has evidence behind it.",
+      "cardBody": "Pre-launch decisions, with AI evidence instead of instinct.",
       "highlights": [
-        "Market sensing",
-        "Category opportunity scan",
-        "First-market recommendation"
+        "Pre-launch AI decision layer",
+        "Synthetic consumer simulation",
+        "Compare options before spend"
       ],
-      "summaryLabel": "What this service answers",
-      "answerTitle": "Before spending, choose the market with a reason.",
-      "answerBody": "This service helps teams avoid a broad overseas launch with weak assumptions. UCYX turns market, category, competitor, demand, and entry feasibility signals into a first test recommendation.",
-      "blocks": [
+      "summaryLabel": "Where this fits",
+      "summaryBody": "NovoChoice runs before market entry spend. Post-launch ROI goes to MMM.",
+      "painsTitle": "Where teams usually get stuck",
+      "painsIntro": "Pre-launch is where the entry decision is still open — and where most of the budget is usually committed without evidence.",
+      "pains": [
         {
-          "title": "Use when",
-          "body": "You have a real product but need a sharper entry choice.",
+          "title": "Strong in China, no clarity on which overseas market to enter first.",
+          "body": "The China numbers are strong, but the team can't agree on which market and which segment deserves the first real test."
+        },
+        {
+          "title": "Two or three concept directions, no way to compare.",
+          "body": "Several directions all sound plausible. The risk is picking the wrong one and burning the budget."
+        },
+        {
+          "title": "Offer, price, and claims feel like guesses.",
+          "body": "These are the parameters that move ROI the most — and they're the ones the team is least willing to commit to."
+        },
+        {
+          "title": "Visual and pack not yet validated.",
+          "body": "Designs are still in revision. The team wants a real read on which direction works before tooling up."
+        }
+      ],
+      "stepsTitle": "How a NovoChoice engagement works",
+      "stepsIntro": "Two stages. From scope alignment at the start to a written recommendation at the end.",
+      "stepsFigureCaption": "Buyer profiles, in every review session.",
+      "steps": [
+        {
+          "title": "Find the right market, category, and concept.",
+          "body": "Before committing real spend, use synthetic consumers to compare which market, category, and concept deserves a real entry test."
+        },
+        {
+          "title": "Compare offer, claims, and visual before locking them.",
+          "body": "Before locking, run the offer, price, claims, visual, and readiness past synthetic consumers — so the first version of the product is already credible at launch."
+        }
+      ],
+      "deliverablesTitle": "What you walk away with",
+      "deliverablesIntro": "A written report and a review session.",
+      "deliverablesFigureCaption": "A bound report, plus a digital dashboard.",
+      "deliverables": [
+        "Market opportunity ranking across the markets you considered",
+        "Concept test report with a recommended direction",
+        "Offer, price, and pack test results",
+        "Claims, message, and proof test results",
+        "Visual hierarchy and listing visual test results",
+        "Launch readiness score and a written go / no-go recommendation"
+      ],
+      "fitWhenTitle": "When NovoChoice is the right call",
+      "fitWhenIntro": "NovoChoice is built for pre-launch decisions. Outside that window, the work belongs to a different service.",
+      "fitWhen": {
+        "yesTitle": "Use NovoChoice when",
+        "yes": [
+          "The market entry decision is still open.",
+          "You have two or more concept directions to compare.",
+          "You need a fast pre-screen before paying for real consumer panels.",
+          "The price, claims, or visual aren't validated yet."
+        ],
+        "noTitle": "Don't use NovoChoice when",
+        "no": [
+          "The product is already launched — use MMM for post-launch ROI.",
+          "The market is already chosen — go straight to GO Drop or Emerging Media.",
+          "You need legal, regulatory, or medical substantiation.",
+          "You need a sales forecast for an existing product."
+        ]
+      },
+      "workflowTitle": "What a typical engagement looks like",
+      "workflow": "Usually two to three weeks. A scope alignment at the start, a written recommendation at the end — with a go / no-go the team can act on directly.",
+      "faqTitle": "Common questions",
+      "faq": [
+        {
+          "q": "How is this different from a real consumer panel?",
+          "a": "Faster, cheaper. It's a pre-screening tool, not a replacement for real research. Use it to compare options before spend; use real panels for high-stakes decisions that justify the cost."
+        },
+        {
+          "q": "How long does a typical engagement take?",
+          "a": "Usually two to three weeks. Faster if the entry question is narrow."
+        },
+        {
+          "q": "Which markets and languages are supported?",
+          "a": "English-speaking overseas markets and the main Asian languages are standard. Other markets are available on request."
+        },
+        {
+          "q": "Can we use this for an existing product, not just a new launch?",
+          "a": "Yes, but the cost-benefit is strongest when the entry decision is still open — typically pre-launch or pre-pivot. For an already-launched product, MMM is the better fit."
+        }
+      ],
+      "primaryCta": "Discuss pre-launch testing",
+      "sideNote": "Typical first reply within one working day. No obligation, no proposal until the scoping call has happened.",
+      "relatedTitle": "Other services"
+    },
+    "go": {
+      "meta": {
+        "title": "GO | Community Co-Creation & New Channel | UCYX",
+        "description": "GO is a community-driven co-creation and new channel full-stack service for Chinese cross-border sellers, covering sensing, design, delivery, and brand equity review."
+      },
+      "kicker": "Service",
+      "shortTitle": "GO",
+      "title": "From factory capacity to overseas community-validated brand.",
+      "intro": "GO is a demand-first overseas brand incubator. Community signal first, co-creation next, then a new channel launch — with brand equity review closing the loop.",
+      "cardBody": "Community-driven co-creation and new channel, full-stack.",
+      "highlights": [
+        "Demand first, production after",
+        "Community-validated brand Drop",
+        "Full-stack from sensing to review"
+      ],
+      "summaryLabel": "Where this fits",
+      "summaryBody": "GO covers all four stages. It is the only service in this stack that spans the full entry path.",
+      "stages": [
+        {
+          "label": "Sense",
+          "title": "Read overseas community signal before tooling.",
+          "body": "Run a Demand Validation Sprint: capture overseas community signals (creator demand, niche communities, wish lists), turn them into a manufacturer-ready brief, with a price band and a go / no-go recommendation.",
           "items": [
-            "Several possible markets are on the table",
-            "Category demand is uncertain",
-            "The team needs a first test scope"
+            "Community signal scan",
+            "Demand Validation Sprint",
+            "Pre-order plan"
           ]
         },
         {
-          "title": "What UCYX can do",
-          "body": "Frame the market entry question and organize signals into a practical decision.",
+          "label": "Design",
+          "title": "Co-create the product with the community.",
+          "body": "Move from brief to concept test with pre-orders. Walk into the factory with community-validated demand, not just a MOQ.",
           "items": [
-            "Market sensing with NovoChoice support",
-            "Category and subcategory opportunity scan",
-            "Entry priority map and test hypothesis"
+            "Concept & Pre-Order Test",
+            "Co-creation design",
+            "Brand & story framing"
           ]
         },
         {
-          "title": "Typical inputs",
-          "body": "A useful diagnostic starts from what the brand already knows.",
+          "label": "Enter",
+          "title": "Run the Drop and open the new channel.",
+          "body": "Execute the full 7-phase Drop cycle (Wish → Pre-validation → Scoping → Production → Fulfillment → Payout → Post-mortem). Each Drop opens a new channel and a community launch page.",
           "items": [
-            "Product category and current sales context",
-            "Candidate markets or regions",
-            "Known competitors, channels, and budget range"
+            "GO Drop Execution",
+            "New channel launch",
+            "Production & fulfillment"
+          ]
+        },
+        {
+          "label": "Evaluate",
+          "title": "Review community engagement and brand equity.",
+          "body": "After each Drop, review community engagement, contribution ledger, and brand equity signals. The retro feeds the next Drop decision.",
+          "items": [
+            "Community engagement review",
+            "Brand equity tracking",
+            "Next Drop decision"
           ]
         }
       ],
-      "deliverablesTitle": "Example outputs",
-      "deliverables": [
-        "Market opportunity memo",
-        "Category priority map",
-        "First-market test recommendation"
+      "boundariesTitle": "What GO is not",
+      "boundaries": [
+        "Not an AI design tool — we use AI internally; you don't buy 'an AI tool'.",
+        "Not another traffic channel (Amazon Ads, TikTok Shop, Walmart).",
+        "Not a cross-border logistics company.",
+        "Not a marketplace."
       ],
-      "primaryCta": "Discuss market entry strategy",
-      "relatedTitle": "Other services in the entry path"
-    },
-    "entryDesign": {
-      "meta": {
-        "title": "Entry Design | UCYX NovoChoice Testing",
-        "description": "UCYX entry design uses NovoChoice to test concepts, offers, positioning, survey logic, and first creative directions before market entry spend."
-      },
-      "kicker": "Service 02",
-      "verb": "Design",
-      "shortTitle": "Entry Design",
-      "title": "Test the offer before larger media spend.",
-      "intro": "UCYX helps brands turn entry assumptions into testable product concepts, offers, positioning, messages, and creative directions.",
-      "cardBody": "Use NovoChoice and research design to test what should enter the market.",
-      "highlights": [
-        "Synthetic consumer test",
-        "Survey design",
-        "Offer and positioning test"
-      ],
-      "summaryLabel": "What this service answers",
-      "answerTitle": "Design the first test before the market judges it for you.",
-      "answerBody": "This service supports the pre-entry moment: before the first serious media budget, UCYX helps compare concepts and messages so the brand can choose a more credible entry route.",
-      "blocks": [
+      "painsTitle": "Where teams usually get stuck",
+      "painsIntro": "GO is demand-first. Teams that skip community signal end up tooling up for a product no overseas audience has asked for.",
+      "pains": [
         {
-          "title": "Use when",
-          "body": "The market looks interesting, but the first expression is not ready.",
-          "items": [
-            "Multiple product prototypes or offers exist",
-            "Positioning is still too domestic-market driven",
-            "The team needs a content and creative test direction"
-          ]
+          "title": "Factory capacity ready, no overseas demand signal.",
+          "body": "The line can produce, but there's no read on which product an overseas community would actually want. Tooling up blind is the expensive risk."
         },
         {
-          "title": "What UCYX can do",
-          "body": "Use NovoChoice as the testing layer, then add research partners where real survey delivery is needed.",
-          "items": [
-            "Synthetic consumer concept test",
-            "Offer and value proposition comparison",
-            "Survey design and first creative recommendation"
-          ]
+          "title": "A concept in mind, no way to prove it.",
+          "body": "The team believes in a direction, but without community validation, the first production run is a guess."
         },
         {
-          "title": "Typical inputs",
-          "body": "The clearer the assumptions, the more useful the pre-entry test.",
-          "items": [
-            "Product photos, prototypes, or mockups",
-            "Candidate offers and positioning lines",
-            "Target user or market assumptions"
-          ]
+          "title": "A product shipped, no community to receive it.",
+          "body": "The listing is live, but there's no community around it — no engagement, no advocacy, no post-purchase content."
+        },
+        {
+          "title": "A Drop run, no structured retro.",
+          "body": "The first push happened, but there's no disciplined review of what worked — so the next Drop repeats the same mistakes."
         }
       ],
-      "deliverablesTitle": "Example outputs",
-      "deliverables": [
-        "Concept test brief",
-        "Offer comparison",
-        "First creative recommendation"
-      ],
-      "primaryCta": "Plan an entry design test",
-      "relatedTitle": "Other services in the entry path"
-    },
-    "entryDelivery": {
-      "meta": {
-        "title": "Entry Delivery | Media Planning, Channel Development, Local Organization | UCYX",
-        "description": "UCYX entry delivery coordinates media planning, channel development, and local organization for Chinese brands entering overseas markets."
-      },
-      "kicker": "Service 03",
-      "verb": "Enter",
-      "shortTitle": "Entry Delivery",
-      "title": "Turn the entry plan into a coordinated market launch.",
-      "intro": "UCYX helps brands coordinate the first market motion across media planning, channel development, creator or agency resources, and local organization.",
-      "cardBody": "Coordinate media, channels, and local operations into one entry sprint.",
-      "highlights": [
-        "Media planning",
-        "Channel development",
-        "Local organization"
-      ],
-      "summaryLabel": "What this service answers",
-      "answerTitle": "Make the first entry motion executable.",
-      "answerBody": "Entry delivery is where strategy becomes a real operating path. UCYX helps define who does what, which channels matter first, and what local support must be in place before scaling.",
-      "blocks": [
+      "stepsTitle": "How a GO engagement works",
+      "stepsIntro": "Four stages. Community signal first, co-created product next, then a Drop that opens a new channel, closed by an equity review.",
+      "steps": [
         {
-          "title": "Media Planning",
-          "body": "Plan the first test mix around discovery, conversion intent, and learning value.",
-          "items": [
-            "Apple Ads and other relevant media channels",
-            "Briefing structure for media agencies and creators",
-            "Budget and test sprint sequencing"
-          ]
+          "title": "Read the overseas community signal.",
+          "body": "Run a Demand Validation Sprint: capture community demand (creators, niche groups, wish lists) and turn it into a manufacturer-ready brief, with a price band and a go / no-go recommendation."
         },
         {
-          "title": "Channel Development",
-          "body": "Build access to channels and service providers that fit the target market.",
-          "items": [
-            "Media agency and channel service matching",
-            "KOL, creator, affiliate, or community routes",
-            "Channel handoff and first-test coordination"
-          ]
+          "title": "Co-create the product with the community.",
+          "body": "Move from brief to a concept test with pre-orders. Walk into the factory with community-validated demand, not just a MOQ."
         },
         {
-          "title": "Local Organization",
-          "body": "Prepare the operating support needed for local market entry.",
-          "items": [
-            "Deel-related hiring, contractor, and payroll context",
-            "Local service provider coordination",
-            "Customer support, localization, and operational checklist"
-          ]
+          "title": "Run the Drop and open the new channel.",
+          "body": "Execute the full Drop cycle: Wish → Pre-validation → Scoping → Production → Fulfillment → Payout → Post-mortem. Each Drop opens a new channel and a community launch page."
+        },
+        {
+          "title": "Review engagement and brand equity.",
+          "body": "After each Drop, review community engagement, contribution ledger, and brand equity signals. The retro feeds the next Drop decision."
         }
       ],
-      "deliverablesTitle": "Example outputs",
+      "deliverablesTitle": "What you walk away with",
+      "deliverablesIntro": "A validated demand brief, a co-created product, and a post-Drop retro you can act on.",
       "deliverables": [
-        "Media plan",
-        "Channel test sprint",
-        "Local organization checklist"
+        "Demand Validation Sprint brief with a price band and go / no-go",
+        "Concept test report with pre-order signal",
+        "Co-creation design and brand story framing",
+        "Executed Drop with a live community launch page",
+        "New channel opened and tracked",
+        "Post-Drop retro covering engagement, contribution ledger, and equity signals",
+        "Next-Drop decision and a written recommendation"
       ],
-      "primaryCta": "Discuss entry delivery",
-      "relatedTitle": "Other services in the entry path"
-    },
-    "entryEvaluation": {
-      "meta": {
-        "title": "Entry Evaluation & ROI | Marketing Mix Modeling | UCYX",
-        "description": "UCYX entry evaluation and ROI review uses marketing mix modeling, attribution review, and channel quality analysis to guide market entry optimization."
+      "fitWhenTitle": "When GO is the right call",
+      "fitWhenIntro": "GO spans all four stages — it's the only service that does. It fits when you want to build a brand from demand up, not buy traffic for an existing one.",
+      "fitWhen": {
+        "yesTitle": "Use GO when",
+        "yes": [
+          "You have factory capacity but no validated overseas demand.",
+          "You want to co-create a product with a community, not ship-and-hope.",
+          "You're building a community-led brand, not just a listing.",
+          "You want a Drop cycle that opens a repeatable new channel."
+        ],
+        "noTitle": "Don't use GO when",
+        "no": [
+          "You only want media buying on Amazon Ads, TikTok Shop, or Walmart — use Emerging Media.",
+          "You need pre-launch concept testing before any demand work — use NovoChoice.",
+          "You only need local hiring and payroll setup — use Localization.",
+          "You need post-launch ROI modeling on existing spend — use MMM."
+        ]
       },
-      "kicker": "Service 04",
-      "verb": "Evaluate",
-      "shortTitle": "Entry Evaluation & ROI",
-      "title": "Read ROI before scaling the next move.",
-      "intro": "UCYX helps brands review attribution, channel quality, market feedback, and return so the next entry decision is clearer.",
-      "cardBody": "Use Marketing Mix Modeling and ROI review to decide what to optimize, scale, or stop.",
+      "workflowTitle": "What a typical engagement looks like",
+      "workflow": "A GO engagement runs across one or more Drops. From the first scope call to a post-Drop retro, the path is demand brief → co-creation → Drop execution → equity review — with the retro feeding the next Drop decision.",
+      "faqTitle": "Common questions",
+      "faq": [
+        {
+          "q": "How is GO different from just buying traffic on a marketplace?",
+          "a": "GO is demand-first and community-led. We don't buy Amazon Ads or TikTok Shop traffic; we build a community-validated product and open a new channel through a Drop cycle. Traffic buying is Emerging Media."
+        },
+        {
+          "q": "How is GO different from NovoChoice?",
+          "a": "NovoChoice is a pre-launch decision layer — synthetic consumers that compare concepts before any spend. GO takes a validated direction and builds it into a real, community-co-created product with a channel behind it."
+        },
+        {
+          "q": "What does a Drop actually involve?",
+          "a": "A Drop is the full cycle: Wish → Pre-validation → Scoping → Production → Fulfillment → Payout → Post-mortem. Each Drop opens a new channel and a community launch page, with a structured retro at the end."
+        },
+        {
+          "q": "Do you use AI inside GO?",
+          "a": "Yes, internally — for signal scan, brief drafting, and post-Drop analysis. But you don't buy 'an AI tool'. The output is a co-created product and a channel, not software."
+        }
+      ],
+      "primaryCta": "Discuss a GO engagement",
+      "sideNote": "Typical first reply within one working day. We scope the demand brief before any production commitment.",
+      "relatedTitle": "Other services"
+    },
+    "emergingMedia": {
+      "meta": {
+        "title": "Emerging Media Channel | Niche & New Media for First Entry | UCYX",
+        "description": "UCYX emerging media channel service focuses on niche and emerging media opportunities for the first market entry push. Apple Search Ads today, more channels added as the platform grows."
+      },
+      "kicker": "Service",
+      "shortTitle": "Emerging Media Channel",
+      "title": "Find a new channel before everyone else does.",
+      "intro": "In the Google / Meta / TikTok mainstream, ROI is compressing. Emerging Media Channel looks at niche and emerging media opportunities — channels where the entry push can still find cheap and qualified audience.",
+      "cardBody": "Niche and new media for the first entry push.",
+      "highlights": [
+        "Apple Search Ads (today)",
+        "Cross-localization metadata",
+        "Niche & emerging media focus"
+      ],
+      "summaryLabel": "Where this fits",
+      "summaryBody": "Emerging Media Channel is an Enter-only service. Sense and Design go through NovoChoice or GO.",
+      "stages": [
+        {
+          "label": "Sense",
+          "title": "Not applicable.",
+          "body": "Emerging Media Channel is Enter-only. Market and concept sensing go through NovoChoice (pre-launch) or GO (community-driven)."
+        },
+        {
+          "label": "Design",
+          "title": "Not applicable.",
+          "body": "Creative and message design for emerging media lives inside the Enter-stage execution — keyword strategy and cross-localization metadata are part of the channel setup, not a separate design stage."
+        },
+        {
+          "label": "Enter",
+          "title": "Place the first entry push on a niche or new channel.",
+          "body": "Execute the emerging media channel push for the first market entry. Today this is Apple Search Ads: Apple App Store bidding on user search, with cross-localization metadata covering up to 1440 indexed characters across 9 locale variants (vs 160 for a single-locale listing).",
+          "items": [
+            "Apple Search Ads launch",
+            "Cross-localization metadata",
+            "Keyword & creative test"
+          ]
+        },
+        {
+          "label": "Evaluate",
+          "title": "Not applicable.",
+          "body": "Emerging media channel performance feeds MMM (post-launch ROI validation), not a separate evaluate stage."
+        }
+      ],
+      "moreTitle": "Channels we are watching",
+      "more": [
+        "TikTok Shop (US / SEA) — for app + e-commerce bridge cases.",
+        "Content-community referral channels (Reddit, Discord, Substack, etc.).",
+        "New platform beta programs (Apple, Meta, Google) where inventory is early."
+      ],
+      "painsTitle": "Where teams usually get stuck",
+      "painsIntro": "Mainstream channels compress ROI fast. The first entry push often misses the niche channels where qualified audience is still cheap.",
+      "pains": [
+        {
+          "title": "Google / Meta / TikTok ROI is compressing.",
+          "body": "Everyone is bidding on the same mainstream inventory. Cost per qualified user keeps climbing, and the first entry push burns budget fighting for the same audience."
+        },
+        {
+          "title": "App installs depend on one saturated channel.",
+          "body": "The app's growth depends on a single mainstream channel. When its cost spikes, there's no backup — no niche channel to absorb the first push."
+        },
+        {
+          "title": "One-locale listing limits discoverability.",
+          "body": "The App Store listing runs in one locale. Cross-market users searching in their own language never find it, and the indexed surface stays small."
+        },
+        {
+          "title": "No read on which emerging channel fits the category.",
+          "body": "New platforms and beta programs appear constantly, but there's no structured view of which one matches the product before the window closes."
+        }
+      ],
+      "stepsTitle": "How an Emerging Media engagement works",
+      "stepsIntro": "Enter-only. We place the first entry push on a niche or new channel — today that's Apple Search Ads — with cross-localization metadata.",
+      "steps": [
+        {
+          "title": "Place the first entry push on Apple Search Ads.",
+          "body": "Bid on user search in the Apple App Store — intent-driven, not interruption-driven. This is the Enter-stage channel where qualified audience is still cheap for the first push."
+        },
+        {
+          "title": "Set up cross-localization metadata.",
+          "body": "Cover up to 1440 indexed characters across 9 locale variants (versus 160 for a single-locale listing). Cross-localization metadata widens the discoverable surface so users searching in their own language find the product."
+        },
+        {
+          "title": "Run keyword and creative tests.",
+          "body": "Test keyword strategy and creative against the entry audience. Read which terms and creatives convert, and feed the results into the next budget decision."
+        }
+      ],
+      "deliverablesTitle": "What you walk away with",
+      "deliverablesIntro": "A live channel placement, a widened discoverable surface, and a test read you can act on.",
+      "deliverables": [
+        "Apple Search Ads launch with keyword strategy",
+        "Cross-localization metadata across up to 9 locale variants",
+        "Keyword and creative test results",
+        "A read on which terms and creatives convert",
+        "Next-budget recommendation feeding MMM"
+      ],
+      "fitWhenTitle": "When Emerging Media is the right call",
+      "fitWhenIntro": "Emerging Media is an Enter-only service. Market and concept sensing go through NovoChoice or GO; post-launch ROI goes to MMM.",
+      "fitWhen": {
+        "yesTitle": "Use Emerging Media when",
+        "yes": [
+          "Mainstream channel ROI is compressing and you need a cheaper qualified push.",
+          "Your app or product needs intent-driven discovery, not interruption ads.",
+          "You want to widen the discoverable surface across markets and languages.",
+          "You're entering a market where a niche channel fits the category."
+        ],
+        "noTitle": "Don't use Emerging Media when",
+        "no": [
+          "The market and concept decisions are still open — use NovoChoice first.",
+          "You want to build a community-validated product from demand up — use GO.",
+          "You need local hiring and payroll setup — use Localization.",
+          "You need post-launch cross-channel ROI modeling — use MMM."
+        ]
+      },
+      "workflowTitle": "What a typical engagement looks like",
+      "workflow": "From the first scope call to a live channel placement. The path is channel selection → Apple Search Ads launch → cross-localization metadata → keyword and creative tests — with the results feeding the next budget decision and, eventually, MMM.",
+      "faqTitle": "Common questions",
+      "faq": [
+        {
+          "q": "How is Emerging Media different from mainstream ad buying?",
+          "a": "We focus on niche and emerging channels where qualified audience is still cheap — today that's Apple Search Ads. We don't run Google, Meta, or TikTok Shop buying as a commodity service; those compress fast."
+        },
+        {
+          "q": "Why Apple Search Ads specifically?",
+          "a": "It's intent-driven: you bid on what users search for, so spend reaches people already looking. Combined with cross-localization metadata, it widens the discoverable surface far beyond a single-locale listing."
+        },
+        {
+          "q": "What does cross-localization metadata actually do?",
+          "a": "A single-locale listing indexes around 160 characters. Cross-localization across 9 locale variants reaches up to 1440 indexed characters — users searching in their own language find the product instead of missing it."
+        },
+        {
+          "q": "Which channels are you watching next?",
+          "a": "TikTok Shop (US / SEA) for app-plus-e-commerce bridge cases, content-community referral channels (Reddit, Discord, Substack), and new platform beta programs where inventory is still early. They're added to the service as the platform grows."
+        }
+      ],
+      "primaryCta": "Discuss emerging media placement",
+      "sideNote": "Typical first reply within one working day. We scope the channel and locale set before any placement.",
+      "relatedTitle": "Other services"
+    },
+    "localization": {
+      "meta": {
+        "title": "Localization | Deel EOR & Local Organization | UCYX",
+        "description": "UCYX localization service uses Deel EOR and local organization support to help Chinese brands build the overseas operating layer fast during market entry."
+      },
+      "kicker": "Service",
+      "shortTitle": "Localization",
+      "title": "Build the overseas operating layer fast.",
+      "intro": "Localization is the Enter-stage service for the operating layer: hiring, paying, and coordinating local people without spinning up a legal entity in every market.",
+      "cardBody": "Deel EOR + local organization, fast.",
+      "highlights": [
+        "Deel EOR setup",
+        "Local organization",
+        "150+ countries covered"
+      ],
+      "summaryLabel": "Where this fits",
+      "summaryBody": "Localization is an Enter-only service. It is the operating layer behind GO Drop execution and emerging media launches.",
+      "stages": [
+        {
+          "label": "Sense",
+          "title": "Not applicable.",
+          "body": "Localization is Enter-only. Local market sensing happens inside the GO Drop cycle."
+        },
+        {
+          "label": "Design",
+          "title": "Not applicable.",
+          "body": "Localization is Enter-only. Local org design is part of the Enter-stage execution — role mapping, payroll setup, and compliance scaffolding."
+        },
+        {
+          "label": "Enter",
+          "title": "Stand up the local operating layer.",
+          "body": "Use Deel EOR (Employer of Record) to hire and pay in target countries without a local legal entity. Deel is the legal employer in 150+ countries; you keep business management of the team.",
+          "items": [
+            "Deel EOR setup",
+            "Local payroll & contractor management",
+            "Local organization design"
+          ]
+        },
+        {
+          "label": "Evaluate",
+          "title": "Not applicable.",
+          "body": "Localization cost & velocity are reported inside the post-launch ROI review (MMM), not as a separate evaluate stage."
+        }
+      ],
+      "moreTitle": "Operating layers being added",
+      "more": [
+        "Localized content production (beyond translation).",
+        "Local KOL / community network.",
+        "Local retail nodes and pickup points.",
+        "Local payment integration (Airwallex, Deel Card, etc.)."
+      ],
+      "painsTitle": "Where teams usually get stuck",
+      "painsIntro": "Entering a market means standing up people there. Spinning up a legal entity in every market is slow, expensive, and usually unnecessary for the first push.",
+      "pains": [
+        {
+          "title": "Need to hire overseas, no local entity.",
+          "body": "The team has found local talent, but there's no legal entity in that market to employ them. Setting one up takes months and locks in fixed cost before the entry is proven."
+        },
+        {
+          "title": "Local payroll and compliance unknown.",
+          "body": "Every market has its own payroll, tax, and contractor rules. Without a local operating layer, the first hire becomes a legal and finance project, not a growth move."
+        },
+        {
+          "title": "Local organization design unclear.",
+          "body": "The team knows they need people, but not which roles, how they report, or how local staff coordinate with HQ. The org design is a blank page."
+        },
+        {
+          "title": "Operating layer built ad hoc, no structure.",
+          "body": "Each new market gets a one-off contractor arrangement. After three markets there's no consistent operating layer — just a pile of incompatible arrangements."
+        }
+      ],
+      "stepsTitle": "How a Localization engagement works",
+      "stepsIntro": "Enter-only. We stand up the local operating layer — hiring, paying, and coordinating local people — without spinning up a legal entity in every market.",
+      "steps": [
+        {
+          "title": "Set up Deel EOR for hiring and payroll.",
+          "body": "Use Deel as Employer of Record to hire and pay in the target country without a local legal entity. Deel is the legal employer in 150+ countries; the client keeps business management of the team."
+        },
+        {
+          "title": "Manage local payroll and contractors.",
+          "body": "Run local payroll, contractor management, and compliance scaffolding through the EOR layer. Tax, benefits, and contracts follow local rules without HQ building them from scratch."
+        },
+        {
+          "title": "Design the local organization.",
+          "body": "Map the roles the entry actually needs, how they report, and how local staff coordinate with HQ. Role mapping, not generic org charts — built around the entry push."
+        }
+      ],
+      "deliverablesTitle": "What you walk away with",
+      "deliverablesIntro": "A working local operating layer — people hired and paid through a compliant structure, with a clear org design.",
+      "deliverables": [
+        "Deel EOR setup covering the target country or countries",
+        "Local payroll and contractor management running",
+        "Compliance scaffolding (tax, benefits, contracts) per local rules",
+        "Local organization design — roles, reporting lines, HQ coordination",
+        "A repeatable operating layer pattern for the next market",
+        "Cost and velocity reporting feeding the post-launch ROI review"
+      ],
+      "fitWhenTitle": "When Localization is the right call",
+      "fitWhenIntro": "Localization is an Enter-only service. It's the operating layer behind GO Drop execution and emerging media launches.",
+      "fitWhen": {
+        "yesTitle": "Use Localization when",
+        "yes": [
+          "You need to hire in a market but don't want a local legal entity.",
+          "You want compliant local payroll and contractor management.",
+          "You need a structured local org design, not ad hoc arrangements.",
+          "You're running a GO Drop or emerging media launch that needs local people."
+        ],
+        "noTitle": "Don't use Localization when",
+        "no": [
+          "The market and concept decisions are still open — use NovoChoice.",
+          "You only need media placement — use Emerging Media.",
+          "You want a community-co-created product launch — use GO.",
+          "You need post-launch ROI modeling — use MMM."
+        ]
+      },
+      "workflowTitle": "What a typical engagement looks like",
+      "workflow": "From the first scope call to a working operating layer. The path is EOR setup → payroll and contractor management → local org design — with cost and velocity reporting feeding the post-launch ROI review (MMM).",
+      "faqTitle": "Common questions",
+      "faq": [
+        {
+          "q": "How is Localization different from setting up our own entity?",
+          "a": "We use Deel EOR, so Deel is the legal employer in 150+ countries and you keep business management of the team. You hire and pay locally without the months and fixed cost of spinning up your own legal entity — useful until the entry is proven."
+        },
+        {
+          "q": "Do we lose control of the local team under an EOR?",
+          "a": "No. Deel is the legal employer for compliance; you direct the day-to-day work. The local org design step maps roles, reporting lines, and how local staff coordinate with HQ — so management stays with the client."
+        },
+        {
+          "q": "How is Localization connected to GO and Emerging Media?",
+          "a": "It's the operating layer behind them. A GO Drop or an emerging media launch in a new market often needs local people. Localization stands them up fast so execution isn't blocked on entity setup."
+        },
+        {
+          "q": "What operating layers are being added?",
+          "a": "Localized content production (beyond translation), local KOL and community networks, local retail nodes and pickup points, and local payment integration (Airwallex, Deel Card, and similar). Added as the platform grows."
+        }
+      ],
+      "primaryCta": "Discuss localization setup",
+      "sideNote": "Typical first reply within one working day. We scope the target country and roles before any EOR setup.",
+      "relatedTitle": "Other services"
+    },
+    "mmm": {
+      "meta": {
+        "title": "MMM | Marketing Mix Modeling | Post-launch ROI Validation | UCYX",
+        "description": "UCYX MMM service uses Marketing Mix Modeling for cross-channel ROI validation after the first market entry push, so the next budget decision has evidence behind it."
+      },
+      "kicker": "Service",
+      "shortTitle": "MMM",
+      "title": "Read the post-launch ROI before scaling the next move.",
+      "intro": "MMM is the post-launch validation layer. After the first entry push, use Marketing Mix Modeling to see which channel actually drove sales — so the next budget decision has evidence, not just activity.",
+      "cardBody": "Post-launch cross-channel ROI validation.",
       "highlights": [
         "Marketing Mix Modeling",
-        "Attribution review",
-        "ROI optimization"
+        "Cross-channel attribution",
+        "ROI validation"
       ],
-      "summaryLabel": "What this service answers",
-      "answerTitle": "Separate growth signals from noisy activity.",
-      "answerBody": "This service helps teams understand what the first entry sprint actually learned. UCYX connects channel data, market response, and operating load to practical decisions about budget and next steps.",
-      "blocks": [
+      "summaryLabel": "Where this fits",
+      "summaryBody": "MMM is an Evaluate-only service. It runs after the first entry push, on the data that GO Drop execution, Emerging Media, and Localization have produced.",
+      "stages": [
         {
-          "title": "Use when",
-          "body": "You are already spending, but the next decision is still unclear.",
-          "items": [
-            "Channels report activity but not a clear business signal",
-            "Teams disagree on which route deserves more budget",
-            "The entry test needs a disciplined review"
-          ]
+          "label": "Sense",
+          "title": "Not applicable.",
+          "body": "MMM is post-launch only. Pre-launch decisions go through NovoChoice."
         },
         {
-          "title": "What UCYX can do",
-          "body": "Frame the evaluation around decision quality, not just reporting volume.",
-          "items": [
-            "Marketing Mix Modeling discussion and setup",
-            "Multi-channel attribution review",
-            "Channel quality, market feedback, and ROI readout"
-          ]
+          "label": "Design",
+          "title": "Not applicable.",
+          "body": "MMM is post-launch only. Pre-entry concept and offer testing go through NovoChoice or GO."
         },
         {
-          "title": "Typical inputs",
-          "body": "Measurement becomes stronger when media and sales context are connected.",
+          "label": "Enter",
+          "title": "Not applicable.",
+          "body": "MMM is post-launch only. Entry execution goes through GO Drop execution, Emerging Media, and Localization."
+        },
+        {
+          "label": "Evaluate",
+          "title": "Cross-channel ROI validation, with evidence.",
+          "body": "Run Marketing Mix Modeling on post-launch data — channel spend, sales, traffic, conversion, and operational load. Output is a cross-channel attribution and ROI read, with the next-budget decision explicit.",
           "items": [
-            "Channel spend and campaign timeline",
-            "Traffic, conversion, sales, and market feedback data",
-            "Operational cost, margin, and scaling assumptions"
+            "Marketing Mix Modeling",
+            "Cross-channel attribution",
+            "ROI validation & next-budget decision"
           ]
         }
       ],
-      "deliverablesTitle": "Example outputs",
-      "deliverables": [
-        "MMM review brief",
-        "Channel quality readout",
-        "Optimization roadmap"
+      "boundariesTitle": "What MMM needs",
+      "boundaries": [
+        "Enough post-launch history data to model.",
+        "Channel spend & timeline tagged to the entry push.",
+        "Operational cost and margin assumptions — MMM answers 'where to scale', not 'is it profitable at all'."
       ],
-      "primaryCta": "Review market entry ROI",
-      "relatedTitle": "Other services in the entry path"
+      "painsTitle": "Where teams usually get stuck",
+      "painsIntro": "After the first entry push, every channel reports its own ROI. Without a cross-channel model, the next budget decision is guesswork.",
+      "pains": [
+        {
+          "title": "Every channel claims credit, no cross-channel truth.",
+          "body": "After the push, each platform reports its own attribution. The numbers don't reconcile, and the team can't tell which channel actually drove sales."
+        },
+        {
+          "title": "Next-budget decision based on activity, not evidence.",
+          "body": "The first push is done, and the next budget is being set. Without ROI modeling, the decision leans on last-click reports and gut feel rather than a modeled read."
+        },
+        {
+          "title": "Operational cost missing from the ROI picture.",
+          "body": "Channel spend is tracked, but the operational load — local team, fulfillment, localization cost — isn't in the model. ROI looks better than it is."
+        },
+        {
+          "title": "Can't tell where to scale vs. where to cut.",
+          "body": "Some channels scaled spend, some didn't. Without a cross-channel model, the team can't separate the channels worth scaling from the ones to cut."
+        }
+      ],
+      "stepsTitle": "How an MMM engagement works",
+      "stepsIntro": "Evaluate-only. We run Marketing Mix Modeling on post-launch data to read which channel actually drove sales — with the next-budget decision explicit.",
+      "steps": [
+        {
+          "title": "Gather and tag the post-launch data.",
+          "body": "Collect channel spend, sales, traffic, conversion, and operational load from the entry push. Tag spend and timeline to the same entry window so the model reads one coherent push."
+        },
+        {
+          "title": "Run the Marketing Mix Model.",
+          "body": "Build the model across channels — spend, media, and operational variables — to isolate each channel's contribution to sales. The output is a cross-channel attribution read, not a single-platform report."
+        },
+        {
+          "title": "Read where to scale, with a next-budget decision.",
+          "body": "Translate the model into a recommendation: which channels to scale, which to hold, which to cut. MMM answers 'where to scale next' — with operational cost and margin assumptions made explicit."
+        }
+      ],
+      "deliverablesTitle": "What you walk away with",
+      "deliverablesIntro": "A cross-channel ROI model and a next-budget decision you can defend.",
+      "deliverables": [
+        "Marketing Mix Model across the entry-push channels",
+        "Cross-channel attribution read (not single-platform reports)",
+        "Channel contribution to sales, isolated per channel",
+        "Operational cost folded into the ROI picture",
+        "A next-budget recommendation — scale, hold, or cut per channel",
+        "Margin and assumption log backing the recommendation"
+      ],
+      "fitWhenTitle": "When MMM is the right call",
+      "fitWhenIntro": "MMM is the post-launch validation layer. It runs after the first entry push, on the data the other services have produced.",
+      "fitWhen": {
+        "yesTitle": "Use MMM when",
+        "yes": [
+          "The first entry push is done and you have post-launch data to model.",
+          "Channel spend is tagged to a coherent entry window.",
+          "You need a cross-channel ROI read to set the next budget.",
+          "You want to separate channels worth scaling from channels to cut."
+        ],
+        "noTitle": "Don't use MMM when",
+        "no": [
+          "The product isn't launched yet — use NovoChoice for pre-launch decisions.",
+          "You only need a single channel placed — use Emerging Media.",
+          "You need local people and payroll — use Localization.",
+          "You need a community-co-created product launch — use GO."
+        ]
+      },
+      "workflowTitle": "What a typical engagement looks like",
+      "workflow": "From the first scope call to a next-budget decision. The path is data gathering and tagging → Marketing Mix Modeling across channels → a cross-channel ROI read and a defensible scale/hold/cut recommendation.",
+      "faqTitle": "Common questions",
+      "faq": [
+        {
+          "q": "How is MMM different from platform attribution reports?",
+          "a": "Platform reports each claim credit and don't reconcile. MMM builds a single cross-channel model from spend, media, and operational variables, isolating each channel's real contribution to sales — so the numbers add up to one truth."
+        },
+        {
+          "q": "Does MMM tell us if the product is profitable at all?",
+          "a": "Not directly. MMM answers 'where to scale next' — which channels to grow, hold, or cut. Whether the whole entry is profitable depends on operational cost and margin assumptions, which we make explicit but don't certify as a P&L."
+        },
+        {
+          "q": "How much post-launch data do we need?",
+          "a": "Enough history to model — typically a meaningful run of the first entry push with channel spend and timeline tagged to the same window. We scope the data at the start; if it's too thin, we say so before modeling."
+        },
+        {
+          "q": "How does MMM connect to the other services?",
+          "a": "MMM is the closing layer. It runs on the data the entry push produced — GO Drops, Emerging Media placement, Localization cost — and feeds the next budget decision, which can loop back into a new push."
+        }
+      ],
+      "primaryCta": "Discuss post-launch MMM",
+      "sideNote": "Typical first reply within one working day. We scope the data window before any modeling.",
+      "relatedTitle": "Other services"
     }
   },
   "companyPage": {

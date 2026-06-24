@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "UCYX | 中國品牌出海市場進入支持",
-    "description": "UCYX 幫助中國品牌判斷目標市場，設計進入前測試，協調媒體與本地營運，並復盤市場進入投入回報。"
+    "description": "UCYX 幫助中國品牌判斷目標市場，設計進入前測試，協調媒體與本地運營，並復盤市場進入投入回報。"
   },
   "nav": {
     "primary": "主導航",
@@ -10,8 +10,8 @@
     "partnerNetwork": "生態網絡",
     "about": "關於",
     "faq": "FAQ",
-    "contact": "聯絡",
-    "menu": "打開導航選單",
+    "contact": "聯繫",
+    "menu": "打開導航菜單",
     "company": "公司"
   },
   "language": {
@@ -87,23 +87,23 @@
     ]
   },
   "problem": {
-    "title": "很多產品不是不夠好，而是卡在了市場進入這一步。",
+    "title": "很多產品並非品質欠佳,而是受困於市場進入環節。",
     "body": "難點往往不只是找渠道，而是誰來把測試、落地和投入回報復盤連成一條路。",
     "label": "市場進入痛點輪播",
     "kicker": "常見卡點",
     "dotLabel": "查看痛點",
     "painPoints": [
-      "產品不錯，但到底先去哪個市場、哪個細分類目？",
-      "廣告可以投，但價值主張、定位和內容真的準備好了嗎？",
-      "供應商和代理都能找，但誰對從測試到投入回報這條路負責？"
+      "產品已具備一定基礎,但應優先選擇哪個市場、哪個細分類目?",
+      "具備投放條件,但價值主張、定位與內容是否真正就緒?",
+      "供應商與代理均具備尋獲空間,但就測試至投入回報這條鏈路,由誰承擔整體責任?"
     ]
   },
   "growthSystem": {
     "title": "市場進入不是一堆服務，而是一條路。",
-    "body": "UCYX 把出海市場進入拆成四步：先判斷機會，再設計測試，接着落地進入，最後看回報。",
+    "body": "UCYX 把出海市場進入拆成四步：先判斷機會，再設計測試，接著落地進入，最後看回報。",
     "workflowLabel": "UCYX 市場進入路徑",
     "briefLabel": "市場進入簡報",
-    "servicesLabel": "可以做甚麼",
+    "servicesLabel": "可以做什麼",
     "sourceLabel": "能力來源",
     "visualLabel": "路徑",
     "questionLabel": "當前要回答的問題",
@@ -151,7 +151,7 @@
       {
         "title": "進入前測試",
         "verb": "設計",
-        "body": "在花大預算之前，先測試產品概念、價值主張、定位和內容方向。",
+        "body": "在投入大額資源之前,先對產品概念、價值主張、定位與內容方向進行系統測試。",
         "brand": "Demo",
         "brandMark": "D",
         "brandAlt": "Demo",
@@ -175,7 +175,7 @@
           "比較 offer、定位和表達方式，先選出更適合目標市場的一版。",
           "在正式花錢之前，確定更值得進入第一輪測試的創意方向。"
         ],
-        "demoAlt": "用於概念測試、價值主張、定位和內容方向判斷的 AI consumer lab demo。",
+        "demoAlt": "概念測試、價值主張、定位和內容方向判斷的 AI 消費者實驗室 demo。",
         "primaryService": "合成消費者測試",
         "secondaryService": "價值主張、定位、創意和問卷設計。",
         "source": "NovoChoice + 精選研究夥伴",
@@ -184,40 +184,40 @@
       {
         "title": "進入執行",
         "verb": "進入",
-        "body": "用合適的媒體、達人、渠道服務商和本地營運，把第一輪進入動作跑起來。",
+        "body": "把合適的媒體、達人、渠道服務商和本地運營接上,把第一輪進入動作落到實處。",
         "brand": "Demo",
         "brandMark": "D",
         "brandAlt": "Demo",
         "questions": [
           "先用哪些渠道打開市場？",
-          "媒體、達人和本地營運怎麼配合？",
+          "媒體、達人和本地運營怎麼配合？",
           "第一輪進入動作由誰協調到底？"
         ],
         "services": [
           "渠道測試衝刺",
           "媒體達人協同",
-          "本地營運支持"
+          "本地運營支持"
         ],
         "deliverables": [
           "渠道測試計劃",
           "媒體達人簡報",
-          "本地營運清單"
+          "本地運營清單"
         ],
         "demoUses": [
           "把第一輪渠道測試排清楚，讓媒體、達人和服務商按同一節奏推進。",
           "把進入策略翻譯成 agency、達人和內容團隊能執行的 brief。",
-          "在進入動作開始前，先看清本地營運、招聘和服務承接事項。"
+          "在進入動作開始前，先看清本地運營、招聘和服務承接事項。"
         ],
-        "demoAlt": "用於媒體、達人、渠道服務商和本地營運協同的日本市場進入 demo。",
+        "demoAlt": "用於媒體、達人、渠道服務商和本地運營協同的日本市場進入 demo。",
         "primaryService": "渠道測試衝刺",
-        "secondaryService": "媒體、達人與本地營運進入支持。",
+        "secondaryService": "媒體、達人與本地運營進入支持。",
         "source": "UCYX + media agencies + Deel/本地夥伴",
         "visualAlt": "進入交付桌面，包含產品包裹、媒體渠道卡片、達人內容板和夥伴交付路線。"
       },
       {
         "title": "投入回報評估",
         "verb": "復盤",
-        "body": "看清歸因、渠道質量、市場反饋和投入回報，再決定優化、加碼還是停止。",
+        "body": "釐清歸因、渠道品質、市場回饋與投入回報,再決定優化、繼續投入或暫停。",
         "brand": "Demo",
         "brandMark": "D",
         "brandAlt": "Demo",
@@ -234,10 +234,10 @@
         "deliverables": [],
         "demoUses": [
           "把渠道信號接到第一版 ROI 判斷，不假裝每個觸點都能完全確定。",
-          "從噪音流量裏分辨哪些信號值得繼續投入預算和營運資源。",
+          "從噪音流量裡分辨哪些信號值得繼續投入預算和運營資源。",
           "把進入復盤轉成下一步動作：優化、放量，或者停下來。"
         ],
-        "demoAlt": "用於進入 ROI 復盤的 marketing mix modeling dashboard demo。",
+        "demoAlt": "進入 ROI 復盤的 MMM 儀表板 demo。",
         "primaryService": "投入回報復盤",
         "secondaryService": "多渠道歸因、投入回報復盤和下一步優化路線圖。",
         "source": "UCYX + measurement partners",
@@ -247,13 +247,13 @@
   },
   "novochoice": {
     "title": "NovoChoice",
-    "body": "NovoChoice 用消費者合成 AI，幫助品牌在正式投放或進入市場前，快速測試產品概念、價值主張、定位、廣告創意和營銷內容。更多產品細節，可以直接訪問 NovoChoice.com。",
+    "body": "NovoChoice 用合成消費者 AI,幫助品牌在正式投放或進入市場前,快速驗證產品概念、價值主張、定位、廣告創意與營銷內容。更多細節,可以直接訪問 NovoChoice.com。",
     "externalCta": "訪問 NovoChoice.com",
     "externalUrl": "https://novochoice.com"
   },
   "partnerNetwork": {
-    "title": "服務生態覆蓋。",
-    "body": "當一條市場進入路徑需要媒體、commerce、營運、AI、研究或成效衡量能力時，UCYX 會圍繞這些服務生態來組織討論和交付。以下內容用於說明能力範圍，具體協作方式會因項目而異。",
+    "title": "服務生態全景。",
+    "body": "一條市場進入路徑需要媒體、商業、運營、AI、研究或效果衡量能力時,UCYX 會圍繞這些服務生態來組織討論和交付。下面列的是能力範圍,具體合作方式因項目而異。",
     "label": "UCYX 服務生態覆蓋",
     "controlsLabel": "選擇生態項目",
     "groupLabel": "查看生態項目",
@@ -261,55 +261,52 @@
       {
         "token": "AI",
         "name": "AAAI China GBA Chapter",
-        "description": "AI 社群與大灣區知識網絡。"
+        "description": "AI 社群網絡。",
+        "image": "aaai"
       },
       {
         "token": "NC",
         "name": "NovoChoice",
-        "description": "UCYX 自研的消費者合成 AI，用於產品、價值主張、定位和概念測試。"
+        "description": "合成消費者 AI。",
+        "image": "novochoice"
       },
       {
-        "token": "HR",
+        "token": "GO",
+        "name": "GO",
+        "description": "首發社群 drop。",
+        "image": "go"
+      },
+      {
+        "token": "DL",
         "name": "Deel",
-        "description": "海外招聘、contractor、payroll 和用工基礎設施語境。"
+        "description": "海外用工與薪酬。",
+        "image": "deel"
       },
       {
-        "token": "ME",
+        "token": "AE",
         "name": "Analyticedge",
-        "description": "歸因、營銷成效和投入回報衡量能力語境。"
-      },
-      {
-        "token": "B2B",
-        "name": "Alibaba.com",
-        "description": "連接中國供應鏈與全球買家的跨境 commerce 生態。"
-      },
-      {
-        "token": "AC",
-        "name": "Accio Work",
-        "description": "面向採購、營運、市場研究和跨境業務任務的 AI agent 工作流語境。"
-      },
-      {
-        "token": "AA",
-        "name": "Apple Ads",
-        "description": "Apple 廣告和 App 發現渠道語境。"
-      },
-      {
-        "token": "SP",
-        "name": "Shopify",
-        "description": "DTC 獨立站、品牌店舖和 commerce 營運語境。"
+        "description": "營銷效果衡量。",
+        "image": "analyticedge"
       },
       {
         "token": "AW",
-        "name": "Airwallex",
-        "description": "跨境收款、支付和全球賬戶基礎設施語境。"
+        "name": "Accio Work",
+        "description": "AI 採購助手。",
+        "image": "accio"
+      },
+      {
+        "token": "SH",
+        "name": "Shopify",
+        "description": "DTC 獨立站。",
+        "image": "shopify"
       }
     ],
     "cta": "加入 UCYX 生態網絡",
-    "note": "這個生態圖用於說明服務覆蓋面，也會隨着客戶需求、目標市場和渠道語境持續更新。"
+    "note": "這個生態圖用於說明服務覆蓋面，也會隨著客戶需求、目標市場和渠道語境持續更新。"
   },
   "about": {
     "title": "UCYX 讓市場進入真正落地。",
-    "body": "我們不是只賣一次投放，也不是只交一份報告。UCYX 會把策略、設計、交付和回報復盤連起來，先判斷該測哪條路，再決定怎麼調、要不要加碼。",
+    "body": "我們不僅提供單次投放支援,也並非僅交付一份報告。UCYX 將策略、設計、交付與回報復盤串聯,先判斷該測試哪條路徑,再決定如何調整、是否追加投入。",
     "factsLabel": "UCYX 公司與能力事實",
     "facts": [
       {
@@ -328,7 +325,7 @@
     "principles": [
       "先把目標市場、品類機會和進入假設說清楚。",
       "進入前，測試產品概念、價值主張、定位和內容方向。",
-      "進入後，復盤渠道質量、營運負擔和投入回報，再決定優化或放量。"
+      "進入後，復盤渠道質量、運營負擔和投入回報，再決定優化或放量。"
     ]
   },
   "faq": {
@@ -336,38 +333,38 @@
     "label": "UCYX 常見問題",
     "items": [
       {
-        "question": "UCYX 到底做甚麼？",
+        "question": "UCYX 到底做什麼？",
         "answer": "UCYX 是中國品牌出海的市場進入全棧支持夥伴。我們不只是幫你找渠道，也會一起判斷先去哪裡、怎麼測試、如何落地，以及投入回報是否值得繼續加碼。"
       },
       {
-        "question": "甚麼樣的品牌適合找 UCYX？",
+        "question": "什麼樣的品牌適合找 UCYX？",
         "answer": "更適合已經有產品、供應鏈或跨境銷售基礎的團隊。你可能已經開始出海，也可能正準備選擇第一個市場，但需要一條更清楚、更能落地的進入路徑。"
       },
       {
-        "question": "UCYX 是媒體代理、顧問公司，還是軟件？",
-        "answer": "更準確地說，UCYX 是市場進入支持夥伴。策略、設計、交付和復盤是一條完整路徑；NovoChoice 是其中的自研測試能力，生態資源則用於補齊媒體、營運和衡量等環節。"
+        "question": "UCYX 是媒體代理、諮詢公司，還是軟體？",
+        "answer": "更準確地說,UCYX 是市場進入全鏈路支援夥伴。策略、設計、交付、復盤構成完整鏈路;NovoChoice 是其中自研的測試能力;媒體、運營、衡量等環節,由生態資源承接。"
       },
       {
-        "question": "NovoChoice 在這裡扮演甚麼角色？",
-        "answer": "NovoChoice 用於進入前的產品概念、價值主張、定位和營銷內容測試，幫助品牌在正式投放前先看清哪套方案更值得測。更多產品資訊可以訪問 NovoChoice.com。"
+        "question": "NovoChoice 在這裡扮演什麼角色？",
+        "answer": "NovoChoice 用於進入前的產品概念、價值主張、定位和營銷內容測試，幫助品牌在正式投放前先看清哪套方案更值得測。更多產品信息可以訪問 NovoChoice.com。"
       },
       {
         "question": "你們會負責實際投放和落地嗎？",
-        "answer": "會。UCYX 可以根據項目需要，協調媒體、達人、渠道服務商和本地營運支持。具體交付邊界會按目標市場、渠道、預算和客戶需求來確認。"
+        "answer": "看項目。UCYX 可以協調媒體、達人、渠道服務商和本地運營支持,具體邊界按目標市場、渠道、預算和客戶需求來定。"
       },
       {
         "question": "生態網絡裡的名字代表正式合作夥伴嗎？",
-        "answer": "生態網絡用於說明 UCYX 會涉及的能力範圍，不代表所有項目都有同一種合作關係、可用方式或交付角色。具體協作方式會根據項目來定。"
+        "answer": "生態網絡說的是 UCYX 會涉及的能力範圍,不一定所有項目都有同一種合作方式或交付角色,具體怎麼搭,看項目來。"
       },
       {
-        "question": "第一次診斷需要準備甚麼？",
-        "answer": "準備好你的品類、產品階段、目標或候選市場、已有渠道，以及當前最想做的決定。UCYX 會幫你把這些資訊整理成第一批值得回答的市場進入問題。"
+        "question": "第一次診斷需要準備什麼？",
+        "answer": "請提供你的品類、產品階段、目標或候選市場、已有渠道,以及當前最亟需決策的事項。UCYX 將協助梳理為第一批值得回答的市場進入問題。"
       }
     ]
   },
   "finalCta": {
     "title": "準備認真規劃下一步出海了嗎？",
-    "body": "告訴我們你的品類、目標市場和現在最卡的問題。UCYX 會幫你整理第一批值得回答的策略、設計、交付和投入回報問題。",
+    "body": "說明你的品類、目標市場,以及當前最亟需解決的核心問題。UCYX 協助梳理第一批值得回答的策略、設計、交付、ROI 問題。",
     "primaryCta": "預約一次市場進入診斷",
     "secondaryCta": "了解生態網絡",
     "email": "services@ucyx.com",
@@ -377,7 +374,7 @@
     "description": "中國品牌出海的市場進入全棧支持。",
     "navigation": "導航",
     "resources": "資源",
-    "contact": "聯絡",
+    "contact": "聯繫",
     "location": "中國大灣區",
     "servicesOverview": "服務總覽",
     "company": "公司",
@@ -385,8 +382,8 @@
   },
   "successStories": {
     "title": "成功故事",
-    "body": "客戶案例會在獲得授權後發布。這裡將整理 UCYX 在市場進入策略、進入前測試、進入執行和投入回報復盤中的真實合作故事。",
-    "primaryCta": "聊聊你的市場進入案例",
+    "body": "客戶案例在獲得授權後方可發佈。此處匯總 UCYX 在市場進入策略、進入前測試、進入執行與投入回報復盤方面的真實合作案例。",
+    "primaryCta": "溝通你的市場進入案例",
     "secondaryCta": "返回 UCYX",
     "cards": [
       {
@@ -409,306 +406,856 @@
   "servicesMega": {
     "label": "服務菜單",
     "eyebrow": "UCYX 服務體系",
-    "title": "圍繞市場進入的四類服務。",
-    "body": "從判斷機會，到設計進入前測試，再到執行進入和回報復盤，UCYX 把原本分散的服務組織成一條可推進的路徑。",
-    "servicesLabel": "包含服務",
-    "serviceCta": "查看服務",
-    "overviewCta": "查看全部服務",
+    "title": "圍繞市場進入的五項能力。",
+    "body": "上市前的感知和設計、進入推進、上市後 ROI 復盤,走的是同一條可問責的路徑。",
+    "stagesLabel": "覆蓋階段",
+    "capabilitiesLabel": "包含能力",
+    "overviewCta": "查看服務總覽",
     "diagnosticCta": "預約診斷",
     "items": [
       {
-        "href": "/services/market-entry-strategy",
-        "verb": "判斷",
-        "title": "市場進入策略",
-        "previewTitle": "先用更清楚的理由，選擇第一輪市場。",
-        "body": "用 NovoChoice 和市場信號，判斷先進入哪個市場、哪個品類、哪個細分類目。",
-        "brand": "NovoChoice",
-        "points": [
-          "Market Sensing",
-          "品類機會掃描",
-          "第一市場建議"
+        "href": "/services/novochoice",
+        "name": "NovoChoice",
+        "tag": "上市前 AI 測試",
+        "body": "上市前的合成消費者 AI。",
+        "stages": [
+          "感知",
+          "設計"
+        ],
+        "capabilities": [
+          "市場機會發現",
+          "概念與想法測試",
+          "Offer、價格與規格測試",
+          "訴求與信息測試",
+          "上市就緒度模擬"
         ]
       },
       {
-        "href": "/services/entry-design",
-        "verb": "設計",
-        "title": "進入前測試",
-        "previewTitle": "在預算真正投入前，先測試賣點和表達。",
-        "body": "用 NovoChoice 測試產品概念、價值主張、定位、問卷邏輯和第一輪創意方向。",
-        "brand": "NovoChoice",
-        "points": [
-          "合成消費者測試",
-          "問卷設計",
-          "賣點定位測試"
+        "href": "/services/go",
+        "name": "GO",
+        "tag": "需求驅動 Drop",
+        "body": "需求驅動的社群 drop。",
+        "stages": [
+          "感知",
+          "設計",
+          "進入",
+          "復盤"
+        ],
+        "capabilities": [
+          "需求驗證 Sprint",
+          "概念與預訂測試",
+          "Drop 執行",
+          "社區參與復盤"
         ]
       },
       {
-        "href": "/services/entry-delivery",
-        "verb": "進入",
-        "title": "進入執行",
-        "previewTitle": "把進入計劃變成可協同執行的市場動作。",
-        "body": "把第一輪進入動作組織起來，覆蓋媒體規劃、渠道開發和本地組織。",
-        "token": "Media + Ops",
-        "points": [
-          "Media Planning",
-          "Channel Development",
-          "Local Organization"
+        "href": "/services/emerging-media",
+        "name": "新興媒體渠道",
+        "tag": "小眾新媒體投放",
+        "body": "首發的小眾與新興媒體。",
+        "stages": [
+          "進入"
+        ],
+        "capabilities": [
+          "Apple Search Ads",
+          "跨本地化 metadata",
+          "關鍵詞與創意測試"
         ]
       },
       {
-        "href": "/services/entry-evaluation-roi",
-        "verb": "復盤",
-        "title": "投入回報評估",
-        "previewTitle": "在繼續加碼前，看清哪些動作真的有效。",
-        "body": "用 Marketing Mix Modeling 和歸因復盤，看清哪些信號值得繼續投入。",
-        "token": "MMM",
-        "points": [
-          "Marketing Mix Modeling",
-          "歸因復盤",
-          "ROI 優化"
+        "href": "/services/localization",
+        "name": "本地化",
+        "tag": "本地運營搭建",
+        "body": "海外用工 + 本地團隊。",
+        "stages": [
+          "進入"
+        ],
+        "capabilities": [
+          "Deel EOR 搭建",
+          "本地組織"
+        ]
+      },
+      {
+        "href": "/services/mmm",
+        "name": "MMM",
+        "tag": "ROI 建模複盤",
+        "body": "首發後的跨渠道 ROI。",
+        "stages": [
+          "複盤"
+        ],
+        "capabilities": [
+          "營銷組合建模",
+          "ROI 驗證"
         ]
       }
-    ]
+    ],
+    "aiBlock": {
+      "kicker": "AI 服務",
+      "body": "五項服務底下的 AI 層。",
+      "items": [
+        {
+          "name": "Accio Work",
+          "body": "多 agent 營運工作流。"
+        },
+        {
+          "name": "組織 AI 能力培訓",
+          "body": "從 prompt 到多 agent。"
+        },
+        {
+          "name": "FDE",
+          "body": "嵌入式 AI 工程。"
+        }
+      ]
+    }
   },
   "servicesOverview": {
     "meta": {
-      "title": "UCYX 服務 | 中國品牌出海市場進入支持",
-      "description": "了解 UCYX 為中國品牌提供的市場進入策略、進入前測試、進入執行和投入回報評估服務。"
+      "title": "UCYX 服務 | 中國品牌出海的五項能力",
+      "description": "了解 UCYX 為中國品牌提供的服務：NovoChoice 上市前 AI、GO 社區共創、新興媒體渠道、本地化、上市後 MMM。"
     },
     "kicker": "服務",
-    "title": "把市場進入拆成更清楚的四步。",
-    "intro": "UCYX 不把服務做成一張散亂菜單，而是圍繞品牌真實的進入決策，拆成判斷、設計、進入和復盤四個連續動作。",
-    "primaryCta": "預約一次市場進入診斷",
-    "secondaryCta": "回到首頁服務路徑"
+    "title": "五項能力，一條市場進入路徑。",
+    "intro": "UCYX 把市場進入組織為五個能力,分布在感知、設計、進入、復盤四個階段。每個能力管路徑的不同一段,合起來就是從上市前決策到上市後 ROI 驗證的一條可問責鏈路。",
+    "matrixHeading": "每項能力,落在哪一段。",
+    "stagesLabel": "階段",
+    "servicesLabel": "能力",
+    "stageLabels": {
+      "sense": "感知",
+      "design": "設計",
+      "enter": "進入",
+      "evaluate": "復盤"
+    },
+    "stageDescriptions": {
+      "sense": "先找對的市場、品類和概念。",
+      "design": "在鎖定之前比較 offer、訴求和視覺。",
+      "enter": "用對的本地運營層，把進入推進放在對的渠道上。",
+      "evaluate": "在加碼之前讀懂上市後 ROI。"
+    },
+    "matrix": {
+      "novochoice": {
+        "name": "NovoChoice",
+        "tag": "上市前 AI",
+        "stages": [
+          "sense",
+          "design"
+        ]
+      },
+      "go": {
+        "name": "GO",
+        "tag": "社區共創",
+        "stages": [
+          "sense",
+          "design",
+          "enter",
+          "evaluate"
+        ]
+      },
+      "emergingMedia": {
+        "name": "新興媒體渠道",
+        "tag": "僅進入階段",
+        "stages": [
+          "enter"
+        ]
+      },
+      "localization": {
+        "name": "本地化",
+        "tag": "僅進入階段",
+        "stages": [
+          "enter"
+        ]
+      },
+      "mmm": {
+        "name": "MMM",
+        "tag": "上市後驗證",
+        "stages": [
+          "evaluate"
+        ]
+      }
+    },
+    "primaryCta": "預約市場進入診斷",
+    "secondaryCta": "返回首頁路徑"
   },
   "servicePages": {
-    "marketEntryStrategy": {
+    "novochoice": {
       "meta": {
-        "title": "市場進入策略 | UCYX",
-        "description": "UCYX 市場進入策略幫助中國品牌在第一輪測試前，比較目標市場、品類和細分類目的機會。"
+        "title": "NovoChoice | 上市前合成消費者 AI | UCYX",
+        "description": "NovoChoice 用合成消費者 AI 幫助品牌團隊在市場進入前，比較市場、品類、概念、offer、訴求、視覺和上市就緒度。"
       },
-      "kicker": "服務 01",
-      "verb": "判斷",
-      "shortTitle": "市場進入策略",
-      "title": "先判斷第一輪市場進入，應該從哪裡開始。",
-      "intro": "UCYX 幫助品牌在投入資源前，比較目標市場、品類和細分類目的機會，避免一開始就把資源鋪散。",
-      "cardBody": "判斷哪個市場、品類和第一輪測試更值得優先做。",
+      "kicker": "服務",
+      "shortTitle": "NovoChoice",
+      "title": "投入之前,把上市這件事定下來。",
+      "intro": "NovoChoice 是 UCYX 體系中專門負責上市前決策的環節。正式決策前,先由合成消費者對市場、概念、offer、訴求、視覺與就緒度進行系統驗證,有依據再投入。",
+      "cardBody": "上市前決策,憑數據,非憑直覺。",
       "highlights": [
-        "市場機會感知",
-        "品類機會掃描",
-        "第一市場建議"
+        "上市前的 AI 決策層",
+        "合成消費者跑測試",
+        "先比再投"
       ],
-      "summaryLabel": "這項服務回答甚麼",
-      "answerTitle": "先有理由，再進入市場。",
-      "answerBody": "這項服務幫助團隊避免在假設不清的時候直接大範圍出海。UCYX 會把市場、品類、競爭、需求和進入可行性信號，整理成更適合第一輪測試的建議。",
-      "blocks": [
+      "summaryLabel": "應用範圍",
+      "summaryBody": "市場進入投入之前的那一段,由 NovoChoice 承擔。上市後的 ROI 復盤,由 MMM 承擔。",
+      "painsTitle": "團隊面臨的典型挑戰",
+      "painsIntro": "上市前是決策尚未封閉的窗口,也是大部分預算在缺乏依據的情況下被敲定的階段。",
+      "pains": [
         {
-          "title": "適合甚麼時候用",
-          "body": "產品已經比較明確，但進入選擇還不夠清楚。",
+          "title": "國內賣得動,海外先進哪,沒共識。",
+          "body": "國內數據表現良好,但海外首站市場的選擇、目標人群的優先排序,內部缺乏統一決策依據。"
+        },
+        {
+          "title": "已梳理 2-3 個概念方向,選擇依據不足。",
+          "body": "多個方向看似均具備可行性,但難以判斷哪個能真正落地。"
+        },
+        {
+          "title": "價格、訴求、規格如何確定,目前主要依賴經驗判斷。",
+          "body": "這幾個對 ROI 影響最大的參數,定價過高將抑制銷量,定價過低則有損品牌形象。"
+        },
+        {
+          "title": "包裝和 listing 視覺還早,想先聽點回饋。",
+          "body": "設計稿已迭代多版,但缺乏真實用戶回饋作為決策依據。"
+        }
+      ],
+      "stepsTitle": "NovoChoice 怎麼走",
+      "stepsIntro": "兩個階段:啟動階段進行一次範圍對齊,收尾階段交付一份書面建議。",
+      "stepsFigureCaption": "買家畫像,貫穿每一次復盤。",
+      "steps": [
+        {
+          "title": "先把市場、品類、概念找對。",
+          "body": "投入之前,先由合成消費者對比評估哪個市場、品類、概念值得優先進入測試。"
+        },
+        {
+          "title": "鎖定之前,把 offer、訴求、視覺過一遍。",
+          "body": "鎖定之前,對價格、訴求、視覺、就緒度進行系統驗證,確保產品首次面市即具備充分市場依據。"
+        }
+      ],
+      "deliverablesTitle": "可交付成果",
+      "deliverablesIntro": "一份書面報告,加一次復盤。",
+      "deliverablesFigureCaption": "一份裝訂報告,加數字版 dashboard。",
+      "deliverables": [
+        "考慮過的市場之間的機會排序",
+        "概念測試報告,帶推薦方向",
+        "Offer、價格、規格的測試結果",
+        "訴求、信息、證據的測試結果",
+        "視覺層次與 listing 視覺的測試結果",
+        "上市就緒度評分 + 書面 go / no-go 建議"
+      ],
+      "fitWhenTitle": "什麼時候用得上",
+      "fitWhenIntro": "NovoChoice 乾的是上市前那一段。出了這個窗口,留給其他服務。",
+      "fitWhen": {
+        "yesTitle": "用得上的場景",
+        "yes": [
+          "市場進入決策還沒敲定。",
+          "已梳理出多個概念方向,需要進一步比較評估。",
+          "想在真調研之前先做一輪快速預篩。",
+          "價格、訴求、視覺還沒驗證。"
+        ],
+        "noTitle": "用不上的場景",
+        "no": [
+          "產品已進入銷售階段 — 此類需求由 MMM 承接。",
+          "市場已經定下來 — 直接走 GO Drop 或新興媒體渠道。",
+          "需要法律、監管或醫療背書。",
+          "想算已上市產品的銷售預測。"
+        ]
+      },
+      "workflowTitle": "一次合作通常長什麼樣",
+      "workflow": "通常 2–3 週。啟動階段進行一次範圍對齊,收尾階段交付一份書面建議,附 go / no-go 建議,團隊可直接據此決策。",
+      "faqTitle": "常被問到的問題",
+      "faq": [
+        {
+          "q": "這跟真實調研是一回事嗎?",
+          "a": "不是。它更快,成本也更低 — 但僅為預篩手段,不能替代真實市場調研。在正式投入前,可借助其對比若干選項;對於高代價的決策,仍需以真實樣本驗證。"
+        },
+        {
+          "q": "做一次要多久?",
+          "a": "通常 2–3 週。進入問題很窄的話,可以更快。"
+        },
+        {
+          "q": "能覆蓋哪些市場 / 語言?",
+          "a": "海外市場的英語和主要亞洲語種是標準。其他按需談。"
+        },
+        {
+          "q": "已經賣著的也能用嗎?",
+          "a": "可以使用,但最佳介入時機為上市前或重大轉型前 — 即決策尚未封閉的階段。產品已進入銷售階段的,MMM 是更合適的工具。"
+        }
+      ],
+      "primaryCta": "溝通上市前測試方案",
+      "sideNote": "通常一個工作日內首次回覆。面談為方案啟動的前提;未確認前不啟動方案撰寫,且不收取任何啟動費。",
+      "relatedTitle": "其他服務"
+    },
+    "go": {
+      "meta": {
+        "title": "GO | 社區共創與新渠道 | UCYX",
+        "description": "GO 是面向中國跨境賣家的社區驅動共創與新渠道全鏈路服務，覆蓋感知、設計、執行和品牌權益復盤。"
+      },
+      "kicker": "服務",
+      "shortTitle": "GO",
+      "title": "從工廠產能，到海外社區驗證的品牌。",
+      "intro": "GO 緊密對接海外社區需求。先獲取社區信號,再進行共創,繼而啟動新渠道,最終以品牌權益復盤收口。",
+      "cardBody": "社區共創 + 新渠道,一條龍。",
+      "highlights": [
+        "先看需求,再下產線",
+        "社區驗證過的品牌 Drop",
+        "從感知到復盤,一條路走完"
+      ],
+      "summaryLabel": "應用範圍",
+      "summaryBody": "GO 是這個體系中唯一完整覆蓋四個階段的服務 — 感知、設計、進入、復盤,貫穿全程。",
+      "stages": [
+        {
+          "label": "感知",
+          "title": "在工具化之前讀海外社區信號。",
+          "body": "跑一次 Demand Validation Sprint:把海外社區信號(創作者需求、niche 社區、願望清單)收上來,做成廠家能照著做的簡報,帶價格區間和 go / no-go 建議。",
           "items": [
-            "幾個候選市場都在討論中",
-            "品類需求和競爭格局還沒看清",
-            "團隊需要確定第一輪測試邊界"
+            "社區信號掃描",
+            "需求驗證 Sprint",
+            "預訂計劃"
           ]
         },
         {
-          "title": "UCYX 可以做甚麼",
-          "body": "先把市場進入問題定義清楚，再把信號整理成可決策的資訊。",
+          "label": "設計",
+          "title": "和社區一起共創產品。",
+          "body": "從簡報到帶預訂的概念測試。帶著社區驗證過的需求進工廠會議,不是只帶 MOQ。",
           "items": [
-            "結合 NovoChoice 做市場機會感知",
-            "掃描品類和細分類目機會",
-            "形成進入優先級和第一輪測試假設"
+            "概念與預訂測試",
+            "共創設計",
+            "品牌與故事框架"
           ]
         },
         {
-          "title": "通常需要甚麼資訊",
-          "body": "越清楚地描述現狀，診斷越有價值。",
+          "label": "進入",
+          "title": "執行 Drop 週期,啟動新渠道。",
+          "body": "把 7 階段 Drop 週期(Wish → Pre-validation → Scoping → Production → Fulfillment → Payout → Post-mortem)從頭到尾走一遍。每個 Drop 同時打開一個新渠道和一個社區啟動頁。",
           "items": [
-            "產品品類和當前銷售情況",
-            "候選市場或目標地區",
-            "已知競品、渠道和預算範圍"
+            "GO Drop 執行",
+            "新渠道啟動",
+            "生產和履約"
+          ]
+        },
+        {
+          "label": "復盤",
+          "title": "復盤社區參與和品牌權益。",
+          "body": "每個 Drop 跑完,就把社區參與、貢獻帳本和品牌權益信號過一遍。復盤的結論,直接交給下一個 Drop 的決策來用。",
+          "items": [
+            "社區參與復盤",
+            "品牌權益跟蹤",
+            "下一個 Drop 決策"
           ]
         }
       ],
-      "deliverablesTitle": "交付樣例",
-      "deliverables": [
-        "市場機會簡報",
-        "品類優先級圖",
-        "第一市場測試建議"
+      "boundariesTitle": "GO 不是什麼",
+      "boundaries": [
+        "UCYX 並非 AI 設計工具。AI 應用於內部工作環節,而非對外銷售的產品。",
+        "不是另一個流量渠道（Amazon Ads、TikTok Shop、Walmart）。",
+        "不是跨境物流公司。",
+        "不是 marketplace。"
       ],
-      "primaryCta": "討論市場進入策略",
-      "relatedTitle": "繼續看其他服務"
-    },
-    "entryDesign": {
-      "meta": {
-        "title": "進入前測試 | UCYX NovoChoice",
-        "description": "UCYX 進入前測試使用 NovoChoice 測試產品概念、價值主張、定位、問卷和第一輪創意方向。"
-      },
-      "kicker": "服務 02",
-      "verb": "設計",
-      "shortTitle": "進入前測試",
-      "title": "在花大預算之前，先測試方案。",
-      "intro": "UCYX 幫助品牌把進入假設變成可測試的產品概念、價值主張、定位、信息和創意方向。",
-      "cardBody": "用 NovoChoice 和研究設計，先測試甚麼更適合進入市場。",
-      "highlights": [
-        "合成消費者測試",
-        "問卷設計",
-        "賣點定位測試"
-      ],
-      "summaryLabel": "這項服務回答甚麼",
-      "answerTitle": "先讓方案經得起測試，再讓市場檢驗。",
-      "answerBody": "這項服務對應進入前的關鍵階段：在第一筆嚴肅投放預算之前，UCYX 幫助你比較概念、offer、定位和內容方向，選出更有理由進入測試的一版。",
-      "blocks": [
+      "painsTitle": "團隊通常卡在哪裡",
+      "painsIntro": "GO 以需求為先。跳過社區信號直接開產線,最後往往是為一個海外社區根本沒要過的產品燒預算。",
+      "pains": [
         {
-          "title": "適合甚麼時候用",
-          "body": "市場看起來有機會，但第一版表達還沒定。",
-          "items": [
-            "有多個產品原型或 offer",
-            "定位還帶有明顯國內市場語境",
-            "需要確定第一輪內容和創意方向"
-          ]
+          "title": "工廠產線就緒,但沒有海外需求信號。",
+          "body": "產線能生產,但對海外社區到底想要哪個產品沒有判斷。盲目開線是最大的成本風險。"
         },
         {
-          "title": "UCYX 可以做甚麼",
-          "body": "用 NovoChoice 做測試層，必要時再結合真實消費者問卷夥伴。",
-          "items": [
-            "合成消費者概念測試",
-            "價值主張和 offer 對比",
-            "問卷設計和第一輪創意建議"
-          ]
+          "title": "腦子裡有方向,但沒有方法驗證。",
+          "body": "團隊相信某個方向,但沒有社區驗證,第一批生產就是賭。"
         },
         {
-          "title": "通常需要甚麼資訊",
-          "body": "進入假設越具體，測試越容易產出判斷。",
-          "items": [
-            "產品圖、原型或 mockup",
-            "候選 offer 和定位表達",
-            "目標用戶或市場假設"
-          ]
+          "title": "產品發了,但沒有社區來接。",
+          "body": "上架了,但沒有社區圍繞它 — 沒有互動,沒有傳播,沒有購後內容。"
+        },
+        {
+          "title": "Drop 跑完了,沒有結構化復盤。",
+          "body": "第一波推進做完了,但沒有對「哪些管用」做紀律性復盤 — 於是下一個 Drop 重複同樣的錯誤。"
         }
       ],
-      "deliverablesTitle": "交付樣例",
-      "deliverables": [
-        "概念測試簡報",
-        "價值主張對比",
-        "第一輪創意建議"
-      ],
-      "primaryCta": "規劃進入前測試",
-      "relatedTitle": "繼續看其他服務"
-    },
-    "entryDelivery": {
-      "meta": {
-        "title": "進入執行 | 媒體規劃、渠道開發、本地組織 | UCYX",
-        "description": "UCYX 進入執行幫助中國品牌協調媒體規劃、渠道開發、本地組織和第一輪市場進入動作。"
-      },
-      "kicker": "服務 03",
-      "verb": "進入",
-      "shortTitle": "進入執行",
-      "title": "把進入計劃變成真正跑起來的動作。",
-      "intro": "UCYX 幫助品牌協調媒體規劃、渠道開發、達人或代理資源，以及本地組織，讓第一輪市場進入有人承接。",
-      "cardBody": "把媒體、渠道和本地營運組織成一輪進入衝刺。",
-      "highlights": [
-        "Media Planning",
-        "Channel Development",
-        "Local Organization"
-      ],
-      "summaryLabel": "這項服務回答甚麼",
-      "answerTitle": "讓第一輪進入動作真的可執行。",
-      "answerBody": "進入執行是策略變成實際操作的階段。UCYX 會幫助明確誰來做、先用哪些渠道、本地營運需要準備甚麼，避免品牌在多個服務商之間失去主線。",
-      "blocks": [
+      "stepsTitle": "GO 合作怎麼展開",
+      "stepsIntro": "四個階段。先讀社區信號,再共創產品,接著做 Drop 打開新渠道,最後用品牌權益復盤收口。",
+      "steps": [
         {
-          "title": "Media Planning",
-          "body": "圍繞發現、轉化意圖和學習價值，設計第一輪測試組合。",
-          "items": [
-            "Apple Ads 和其他相關媒體渠道",
-            "媒體代理和達人 brief 結構",
-            "預算、節奏和測試 sprint 排布"
-          ]
+          "title": "讀海外社區信號。",
+          "body": "跑一次 Demand Validation Sprint:把社區需求(創作者、niche 群組、願望清單)收上來,做成廠家能照著做的簡報,帶價格區間和 go / no-go 建議。"
         },
         {
-          "title": "Channel Development",
-          "body": "為目標市場匹配合適的渠道和服務商資源。",
-          "items": [
-            "媒體 agency 與渠道服務商匹配",
-            "KOL、creator、affiliate 或社群路徑",
-            "渠道對接和第一輪測試協調"
-          ]
+          "title": "和社區共創產品。",
+          "body": "從簡報到帶預訂的概念測試。帶著社區驗證過的需求進工廠會議,不是只帶 MOQ。"
         },
         {
-          "title": "Local Organization",
-          "body": "把當地市場需要的營運支撐提前準備好。",
-          "items": [
-            "圍繞 Deel 的招聘、contractor 和 payroll 討論",
-            "本地服務商協調",
-            "客服、localization 和營運清單"
-          ]
+          "title": "跑 Drop 週期,打開新渠道。",
+          "body": "執行完整 Drop 週期:Wish → Pre-validation → Scoping → Production → Fulfillment → Payout → Post-mortem。每個 Drop 同時打開一個新渠道和一個社區啟動頁。"
+        },
+        {
+          "title": "復盤參與度和品牌權益。",
+          "body": "每個 Drop 跑完,把社區參與、貢獻帳本和品牌權益信號過一遍。復盤的結論直接交給下一個 Drop 決策來用。"
         }
       ],
-      "deliverablesTitle": "交付樣例",
+      "deliverablesTitle": "合作結束後你拿到什麼",
+      "deliverablesIntro": "一份經過驗證的需求簡報,一個社區共創的產品,和一份可以行動的 Drop 復盤。",
       "deliverables": [
-        "媒體規劃",
-        "渠道測試衝刺",
-        "本地組織清單"
+        "Demand Validation Sprint 簡報,含價格區間和 go / no-go",
+        "帶預訂信號的概念測試報告",
+        "共創設計與品牌故事框架",
+        "已執行的 Drop 及上線社區啟動頁",
+        "已打開並追蹤的新渠道",
+        "Drop 後復盤:參與度、貢獻帳本、權益信號",
+        "下一個 Drop 決策及書面建議"
       ],
-      "primaryCta": "討論進入執行",
-      "relatedTitle": "繼續看其他服務"
-    },
-    "entryEvaluation": {
-      "meta": {
-        "title": "投入回報評估 | Marketing Mix Modeling | UCYX",
-        "description": "UCYX 投入回報評估通過 Marketing Mix Modeling、歸因復盤和渠道質量判斷，幫助品牌優化市場進入。"
+      "fitWhenTitle": "什麼時候適合用 GO",
+      "fitWhenIntro": "GO 覆蓋全部四個階段,是這個體系裡唯一如此的服務。適合要從需求出發建品牌,而非花錢買流量的場景。",
+      "fitWhen": {
+        "yesTitle": "適合用 GO",
+        "yes": [
+          "你有工廠產能,但沒有經過驗證的海外需求。",
+          "想和社區共創一個產品,而不是發了再說。",
+          "要建一個社區驅動的品牌,而不只是一個上架連結。",
+          "想要一個可複用的 Drop 週期來打開新渠道。"
+        ],
+        "noTitle": "不適合用 GO",
+        "no": [
+          "只想在 Amazon Ads、TikTok Shop 或 Walmart 買流量 — 用新興媒體渠道。",
+          "需要在任何需求工作之前做上市前概念測試 — 用 NovoChoice。",
+          "只需要本地招聘和薪酬 — 用本地化。",
+          "需要上市後 ROI 建模 — 用 MMM。"
+        ]
       },
-      "kicker": "服務 04",
-      "verb": "復盤",
-      "shortTitle": "投入回報評估",
-      "title": "在繼續加碼之前，先看清回報。",
-      "intro": "UCYX 幫助品牌復盤歸因、渠道質量、市場反饋和投入回報，讓下一步優化、放量或停止更有依據。",
-      "cardBody": "用 Marketing Mix Modeling 和 ROI 復盤，判斷下一步怎麼走。",
+      "workflowTitle": "一個典型的合作長什麼樣",
+      "workflow": "一次 GO 合作橫跨一個或多個 Drop。從第一次對齊到 Drop 後復盤,路徑是需求簡報 → 共創 → Drop 執行 → 權益復盤 — 復盤結論直接交給下一個 Drop 決策。",
+      "faqTitle": "常見問題",
+      "faq": [
+        {
+          "q": "GO 跟直接在 marketplace 買流量有什麼不同?",
+          "a": "GO 以需求為先、社區驅動。我們不在 Amazon Ads 或 TikTok Shop 上買流量;我們用社區驗證的產品加一個 Drop 週期來打開新渠道。買流量是新興媒體渠道的事。"
+        },
+        {
+          "q": "GO 跟 NovoChoice 有什麼不同?",
+          "a": "NovoChoice 是上市前的決策層 — 用合成消費者在花錢之前比較概念。GO 拿已驗證的方向,把它做成一個真實的、社區共創的產品並配上渠道。"
+        },
+        {
+          "q": "一個 Drop 具體包含什麼?",
+          "a": "完整週期:Wish → Pre-validation → Scoping → Production → Fulfillment → Payout → Post-mortem。每個 Drop 打開一個新渠道和社區啟動頁,最後有結構化復盤。"
+        },
+        {
+          "q": "GO 裡用了 AI 嗎?",
+          "a": "用了,內部用 — 做信號掃描、簡報起草和 Drop 後分析。但你買的不是「一個 AI 工具」。產出是一個共創產品和一個渠道,不是軟體。"
+        }
+      ],
+      "primaryCta": "討論 GO 合作",
+      "sideNote": "通常一個工作日內回覆。我們會在任何生產承諾之前先做需求簡報的對齊。",
+      "relatedTitle": "其他服務"
+    },
+    "emergingMedia": {
+      "meta": {
+        "title": "新興媒體渠道 | 小眾與新媒體的首次進入 | UCYX",
+        "description": "UCYX 新興媒體渠道服務聚焦第一次市場推進時的小眾和新興媒體機會。今天是 Apple Search Ads，未來隨平臺擴展更多渠道。"
+      },
+      "kicker": "服務",
+      "shortTitle": "新興媒體渠道",
+      "title": "在所有人之前找到新渠道。",
+      "intro": "在 Google / Meta / TikTok 主流渠道裡,ROI 越壓越緊。新興媒體渠道盯的是 niche 和新冒出來的平台,進入推進時還能找到便宜又精準的渠道。",
+      "cardBody": "第一次進入推進用的小眾、新渠道。",
+      "highlights": [
+        "Apple Search Ads(現在能上)",
+        "跨本地化 metadata",
+        "小眾與新平台機會"
+      ],
+      "summaryLabel": "應用範圍",
+      "summaryBody": "新興媒體渠道僅覆蓋進入階段。感知與設計由 NovoChoice 或 GO 承接。",
+      "stages": [
+        {
+          "label": "感知",
+          "title": "不適用。",
+          "body": "新興媒體渠道僅覆蓋進入階段。市場與概念感知由 NovoChoice(上市前)或 GO(社區驅動)承接。"
+        },
+        {
+          "label": "設計",
+          "title": "不適用。",
+          "body": "新興媒體的創意與資訊設計,納入進入階段的執行環節:關鍵詞策略與跨本地化 metadata 是渠道搭建的一部分,而非獨立的設計階段。"
+        },
+        {
+          "label": "進入",
+          "title": "把第一次進入推進放在小眾或新渠道上。",
+          "body": "執行新興媒體渠道的第一次市場推進。今天是 Apple Search Ads:蘋果應用商店對用戶搜索的競價,配上跨本地化 metadata,最多能覆蓋 9 個語言版本、1440 個可索引字符(單一語言只有 160 個)。",
+          "items": [
+            "Apple Search Ads 啟動",
+            "跨本地化 metadata",
+            "關鍵詞與創意測試"
+          ]
+        },
+        {
+          "label": "復盤",
+          "title": "不適用。",
+          "body": "新興媒體渠道的效果,歸到 MMM 裡一起算(上市後 ROI 驗證),自己不開復盤階段。"
+        }
+      ],
+      "moreTitle": "我們在關注的渠道",
+      "more": [
+        "TikTok Shop(美國 / 東南亞),主打應用 + 電商橋接場景。",
+        "內容社區推薦渠道(Reddit、Discord、Substack 之類)。",
+        "新平台 beta 計劃(Apple、Meta、Google),還沒放量。"
+      ],
+      "painsTitle": "團隊通常卡在哪裡",
+      "painsIntro": "主流渠道 ROI 越壓越快。第一次進入推進往往錯過那些精準用戶還便宜的 niche 渠道。",
+      "pains": [
+        {
+          "title": "Google / Meta / TikTok ROI 在壓縮。",
+          "body": "大家都在同一批主流庫存上競價。每一次合格用戶的成本在漲,第一波推進在這個渠道上燒預算去搶同一群人。"
+        },
+        {
+          "title": "應用安裝只依賴一個飽和渠道。",
+          "body": "增長只繫於一個主流渠道。一旦成本飆升,沒有備胎 — 沒有 niche 渠道來承接第一波推進。"
+        },
+        {
+          "title": "單語言上架限制可發現性。",
+          "body": "App Store 上架只跑一種語言。跨市場的用戶用自己的語言搜尋時找不到你,可索引的覆蓋面始終很小。"
+        },
+        {
+          "title": "不知道哪個新渠道匹配品類。",
+          "body": "新平台和 beta 計劃不斷出現,但沒一個結構化的視角來判斷哪個適合產品,視窗可能已經關了。"
+        }
+      ],
+      "stepsTitle": "新興媒體渠道合作怎麼展開",
+      "stepsIntro": "僅覆蓋進入階段。把第一次進入推進放在 niche 或新渠道上 — 今天是 Apple Search Ads — 配上跨本地化 metadata。",
+      "steps": [
+        {
+          "title": "在 Apple Search Ads 上做第一次進入推進。",
+          "body": "在蘋果 App Store 上對用戶搜尋競價 — 意圖驅動,不是打擾式廣告。這是進入階段的渠道,精準用戶的價格對第一波推進來說仍然便宜。"
+        },
+        {
+          "title": "設置跨本地化 metadata。",
+          "body": "覆蓋最多 9 個語言版本、1440 個可索引字元(單語言只有 160 個)。跨本地化 metadata 擴大可發現面,讓用自己語言搜尋的用戶找到你。"
+        },
+        {
+          "title": "跑關鍵詞和創意測試。",
+          "body": "對進入受眾測試關鍵詞策略和創意。讀出哪些詞和哪些創意轉化,把結論交給下一個預算決策。"
+        }
+      ],
+      "deliverablesTitle": "合作結束後你拿到什麼",
+      "deliverablesIntro": "一個已上線的渠道投放、一個擴大了的可發現面,和一份可以行動的測試讀數。",
+      "deliverables": [
+        "Apple Search Ads 投放,含關鍵詞策略",
+        "最多 9 個語言版本的跨本地化 metadata",
+        "關鍵詞和創意測試結果",
+        "哪些詞和哪些創意轉化的讀數",
+        "交由 MMM 的下一預算建議"
+      ],
+      "fitWhenTitle": "什麼時候適合用新興媒體渠道",
+      "fitWhenIntro": "新興媒體渠道僅覆蓋進入階段。市場與概念感知由 NovoChoice 或 GO 承接,上市後 ROI 由 MMM 承接。",
+      "fitWhen": {
+        "yesTitle": "適合用新興媒體渠道",
+        "yes": [
+          "主流渠道 ROI 在壓縮,需要更便宜的精準推進。",
+          "你的應用或產品需要意圖驅動的發現,而不是打擾式廣告。",
+          "想跨市場跨語言擴大可發現面。",
+          "進入的市場有一個 niche 渠道匹配品類。"
+        ],
+        "noTitle": "不適合用新興媒體渠道",
+        "no": [
+          "市場和概念決策還沒做完 — 先用 NovoChoice。",
+          "想從需求出發建一個社區共創的產品 — 用 GO。",
+          "需要本地招聘和薪酬 — 用本地化。",
+          "需要上市後跨渠道 ROI 建模 — 用 MMM。"
+        ]
+      },
+      "workflowTitle": "一個典型的合作長什麼樣",
+      "workflow": "從第一次對齊到渠道上線。路徑是渠道選擇 → Apple Search Ads 投放 → 跨本地化 metadata → 關鍵詞和創意測試 — 測試結論交給下一個預算決策,並最終匯入 MMM。",
+      "faqTitle": "常見問題",
+      "faq": [
+        {
+          "q": "新興媒體渠道跟主流廣告投放有什麼不同?",
+          "a": "我們聚焦精準用戶還便宜的 niche 和新興渠道 — 今天是 Apple Search Ads。我們不做 Google、Meta 或 TikTok Shop 的標準投放;那些 ROI 壓縮太快。"
+        },
+        {
+          "q": "為什麼是 Apple Search Ads?",
+          "a": "它是意圖驅動的:你競的是用戶搜尋的內容,所以花出去的錢到達的是已經在找你的人。配上跨本地化 metadata,可發現面遠超單語言上架。"
+        },
+        {
+          "q": "跨本地化 metadata 具體做了什麼?",
+          "a": "單語言上架只能索引約 160 個字元。跨本地化覆蓋 9 個語言版本,可索引字元最多到 1440 — 用自己語言搜尋的用戶找得到你,不會再錯過。"
+        },
+        {
+          "q": "你們還在關注哪些渠道?",
+          "a": "TikTok Shop(美國/東南亞)做應用+電商橋接,內容社區推薦渠道(Reddit、Discord、Substack),和新平台 beta 計劃(庫存還早的)。平台發展後逐步加入服務。"
+        }
+      ],
+      "primaryCta": "討論新興媒體投放",
+      "sideNote": "通常一個工作日內回覆。我們會在任何投放之前先做渠道和語言集的對齊。",
+      "relatedTitle": "其他服務"
+    },
+    "localization": {
+      "meta": {
+        "title": "本地化 | Deel EOR 與本地組織 | UCYX",
+        "description": "UCYX 本地化服務用 Deel EOR 和本地組織支持，幫助中國品牌在市場進入期間快速搭建海外運營層。"
+      },
+      "kicker": "服務",
+      "shortTitle": "本地化",
+      "title": "快速搭起海外運營底盤。",
+      "intro": "本地化覆蓋運營層在進入階段的工作:在每個市場正式設立法人之前,先完成當地團隊招聘、薪酬與協調部署。",
+      "cardBody": "Deel EOR + 當地團隊,部署迅速。",
+      "highlights": [
+        "Deel EOR 搭建",
+        "當地團隊招聘",
+        "覆蓋 150+ 國家"
+      ],
+      "summaryLabel": "應用範圍",
+      "summaryBody": "本地化僅覆蓋進入階段,作為 GO Drop 與新興媒體的運營支撐。",
+      "stages": [
+        {
+          "label": "感知",
+          "title": "不適用。",
+          "body": "本地化僅覆蓋進入階段。本地市場的感知納入 GO Drop 週期執行。"
+        },
+        {
+          "label": "設計",
+          "title": "不適用。",
+          "body": "本地化僅覆蓋進入階段。當地團隊搭建(角色、薪酬、合規)亦屬進入階段執行的一部分。"
+        },
+        {
+          "label": "進入",
+          "title": "把本地運營層搭起來。",
+          "body": "用 Deel EOR(Employer of Record)在目標國招人、發薪,不用先開本地法人。Deel 在 150+ 國家做法律雇主,業務團隊怎麼管,還是你說了算。",
+          "items": [
+            "Deel EOR 搭建",
+            "本地薪資與 contractor 管理",
+            "本地組織設計"
+          ]
+        },
+        {
+          "label": "復盤",
+          "title": "不適用。",
+          "body": "本地化的成本和效率,上市後算 ROI 時一起看(MMM),自己不開復盤階段。"
+        }
+      ],
+      "moreTitle": "正在增加的運營層",
+      "more": [
+        "本地化內容生產（不只是翻譯）。",
+        "本地 KOL / 社區網絡。",
+        "本地零售節點和自提點。",
+        "本地支付整合(Airwallex、Deel Card 這類)。"
+      ],
+      "painsTitle": "團隊通常卡在哪裡",
+      "painsIntro": "進入一個市場意味著要有人在那裡。在每個市場開一個本地法人又慢又貴,而且對第一波推進來說通常沒必要。",
+      "pains": [
+        {
+          "title": "需要在海外招人,但沒有本地法人。",
+          "body": "團隊找到了本地人才,但那個市場沒有法人來雇他們。開一個需要幾個月,而且在進入驗證之前就鎖定了固定成本。"
+        },
+        {
+          "title": "本地薪酬和合規不清楚。",
+          "body": "每個市場有自己的薪酬、稅務和合約規則。沒有本地運營層,招第一個人就變成一個法律和財務項目,而不是增長動作。"
+        },
+        {
+          "title": "本地組織設計是空白。",
+          "body": "團隊知道需要人,但不知道哪些角色、怎麼彙報、本地員工怎麼跟總部協調。組織設計是一片空白。"
+        },
+        {
+          "title": "運營層是東拼西湊搭的,沒有結構。",
+          "body": "每個新市場搞一套臨時 contractor 安排。三個市場之後沒有一致的運營層 — 只有一堆互不相容的安排。"
+        }
+      ],
+      "stepsTitle": "本地化合作怎麼展開",
+      "stepsIntro": "僅覆蓋進入階段。搭起本地運營層 — 招人、發薪、協調本地團隊 — 不用在每個市場開本地法人。",
+      "steps": [
+        {
+          "title": "用 Deel EOR 搭建招聘和薪酬。",
+          "body": "用 Deel 作為 Employer of Record 在目標國招人、發薪,不用開本地法人。Deel 在 150+ 國家做法律雇主,業務團隊怎麼管還是你說了算。"
+        },
+        {
+          "title": "管理本地薪酬和 contractor。",
+          "body": "通過 EOR 層跑本地薪酬、contractor 管理和合規腳手架。稅務、福利和合約按當地規則來,總部不用從頭搭。"
+        },
+        {
+          "title": "設計本地組織。",
+          "body": "畫出進入推進真正需要的角色,怎麼彙報,怎麼跟總部協調。角色映射,不是通用組織圖 — 圍繞進入推進來搭。"
+        }
+      ],
+      "deliverablesTitle": "合作結束後你拿到什麼",
+      "deliverablesIntro": "一個能跑的本地運營層 — 人招好了、薪酬通過合規結構在走,組織設計清晰。",
+      "deliverables": [
+        "Deel EOR 搭建,覆蓋目標國",
+        "本地薪酬和 contractor 管理已上線",
+        "合規腳手架(稅務、福利、合約)按當地規則",
+        "本地組織設計 — 角色、彙報線、總部協調",
+        "可複用的運營層模式,供下一個市場用",
+        "成本和效率報告,匯入上市後 ROI 復盤"
+      ],
+      "fitWhenTitle": "什麼時候適合用本地化",
+      "fitWhenIntro": "本地化僅覆蓋進入階段。它是 GO Drop 和新興媒體投放背後的運營支撐。",
+      "fitWhen": {
+        "yesTitle": "適合用本地化",
+        "yes": [
+          "需要在某個市場招人但不想開本地法人。",
+          "需要合規的本地薪酬和 contractor 管理。",
+          "需要結構化的本地組織設計,而不是臨時安排。",
+          "在跑 GO Drop 或新興媒體投放,需要本地人配合。"
+        ],
+        "noTitle": "不適合用本地化",
+        "no": [
+          "市場和概念決策還沒做完 — 用 NovoChoice。",
+          "只需要媒體投放 — 用新興媒體渠道。",
+          "想做一个社區共創的產品上線 — 用 GO。",
+          "需要上市後 ROI 建模 — 用 MMM。"
+        ]
+      },
+      "workflowTitle": "一個典型的合作長什麼樣",
+      "workflow": "從第一次對齊到一個可用的運營層。路徑是 EOR 搭建 → 薪酬和 contractor 管理 → 本地組織設計 — 成本和效率報告匯入上市後 ROI 復盤(MMM)。",
+      "faqTitle": "常見問題",
+      "faq": [
+        {
+          "q": "本地化跟自己開本地法人有什麼不同?",
+          "a": "我們用 Deel EOR,Deel 在 150+ 國家做法律雇主,你保留業務管理權。可以本地招人、發薪,不用花幾個月和固定成本去開法人 — 在進入驗證之前尤其有用。"
+        },
+        {
+          "q": "用 EOR 會不會失去對本地團隊的控制?",
+          "a": "不會。Deel 做法律雇主負責合規;日常工作由你指揮。本地組織設計這步會畫出角色、彙報線和總部協調方式 — 管理權始終在客戶手裡。"
+        },
+        {
+          "q": "本地化跟 GO 和新興媒體渠道什麼關係?",
+          "a": "它是背後的運營支撐。在某個市場做 GO Drop 或新興媒體投放,往往需要本地人。本地化服務把這些人快速搭起來,讓執行不被法人設立拖住。"
+        },
+        {
+          "q": "正在增加的運營層有哪些?",
+          "a": "本地化內容生產(不只是翻譯)、本地 KOL 和社區網絡、本地零售節點和自提點、本地支付整合(Airwallex、Deel Card 等)。隨平台發展逐步加入服務。"
+        }
+      ],
+      "primaryCta": "討論本地化搭建",
+      "sideNote": "通常一個工作日內回覆。我們會在 EOR 搭建之前先做目標國和角色的對齊。",
+      "relatedTitle": "其他服務"
+    },
+    "mmm": {
+      "meta": {
+        "title": "MMM | 營銷組合建模 | 上市後 ROI 驗證 | UCYX",
+        "description": "UCYX MMM 服務用 Marketing Mix Modeling 做跨渠道 ROI 驗證，第一次市場推進之後，讓下一個預算決策有依據。"
+      },
+      "kicker": "服務",
+      "shortTitle": "MMM",
+      "title": "在推進下一步之前，讀懂上市後 ROI。",
+      "intro": "MMM 是上市後那一段的事。第一次進入推進之後,用 Marketing Mix Modeling 看哪個渠道真的帶來了銷售。下一個預算決策才有依據,而非依賴經驗判斷。",
+      "cardBody": "上市後算 ROI 的事。",
       "highlights": [
         "Marketing Mix Modeling",
-        "歸因復盤",
-        "ROI 優化"
+        "跨渠道歸因",
+        "下一個預算決策的憑據"
       ],
-      "summaryLabel": "這項服務回答甚麼",
-      "answerTitle": "把真實增長信號和熱鬧數據分開。",
-      "answerBody": "這項服務幫助團隊看懂第一輪進入到底學到了甚麼。UCYX 會把渠道數據、市場反饋和營運負擔連起來，形成更實際的預算和下一步動作判斷。",
-      "blocks": [
+      "summaryLabel": "應用範圍",
+      "summaryBody": "MMM 僅承擔復盤階段,基於 GO Drop、新興媒體與本地化的運營數據進行評估。",
+      "stages": [
         {
-          "title": "適合甚麼時候用",
-          "body": "已經開始花錢，但下一步還不清楚。",
-          "items": [
-            "渠道有數據，但業務信號不明確",
-            "團隊對該加碼哪個方向有分歧",
-            "第一輪測試需要一次嚴肅復盤"
-          ]
+          "label": "感知",
+          "title": "不適用。",
+          "body": "MMM 僅服務於上市後階段。上市前決策由 NovoChoice 承接。"
         },
         {
-          "title": "UCYX 可以做甚麼",
-          "body": "圍繞決策質量做復盤，而不是只堆報表。",
-          "items": [
-            "Marketing Mix Modeling 討論和設置",
-            "多渠道歸因復盤",
-            "渠道質量、市場反饋和 ROI 讀數"
-          ]
+          "label": "設計",
+          "title": "不適用。",
+          "body": "MMM 僅服務於上市後階段。上市前的概念與 offer 測試,由 NovoChoice 或 GO 承接。"
         },
         {
-          "title": "通常需要甚麼資訊",
-          "body": "媒體數據和銷售語境連起來，復盤才更有意義。",
+          "label": "進入",
+          "title": "不適用。",
+          "body": "MMM 僅服務於上市後階段。進入執行,由 GO Drop、新興媒體與本地化承接。"
+        },
+        {
+          "label": "復盤",
+          "title": "跨渠道算 ROI,憑數據說話。",
+          "body": "基於上市後數據執行 Marketing Mix Modeling — 渠道支出、銷售、流量、轉化、運營負載均納入分析。輸出為跨渠道歸因與 ROI 讀數,為下一個預算決策提供依據。",
           "items": [
-            "渠道花費和 campaign 時間線",
-            "流量、轉化、銷售和市場反饋數據",
-            "營運成本、毛利和放量假設"
+            "Marketing Mix Modeling",
+            "跨渠道歸因",
+            "下一個預算決策的歸因"
           ]
         }
       ],
-      "deliverablesTitle": "交付樣例",
-      "deliverables": [
-        "MMM 復盤簡報",
-        "渠道質量判斷",
-        "下一步優化路線圖"
+      "boundariesTitle": "MMM 需要什麼",
+      "boundaries": [
+        "足夠的上市後歷史數據來建模。",
+        "標註了進入推進的渠道支出和時間線。",
+        "運營成本與毛利假設亦需提供。MMM 僅解答『在何處擴展』,不解答『整體是否盈利』。"
       ],
-      "primaryCta": "復盤市場進入 ROI",
-      "relatedTitle": "繼續看其他服務"
+      "painsTitle": "團隊通常卡在哪裡",
+      "painsIntro": "第一波推進之後,每個渠道都在報自己的 ROI。沒有跨渠道模型,下一個預算決策就是憑感覺。",
+      "pains": [
+        {
+          "title": "每個渠道都在搶功,沒有跨渠道真相。",
+          "body": "推進結束後,每個平台報各自的歸因。數字對不上,團隊分不清到底是哪個渠道真的帶來了銷售。"
+        },
+        {
+          "title": "下一個預算基於活動量而非證據。",
+          "body": "第一波推進做完了,下一個預算在定。沒有 ROI 建模,決策靠的是 last-click 報告和直覺,而不是一個建模過的讀數。"
+        },
+        {
+          "title": "運營成本不在 ROI 圖景裡。",
+          "body": "渠道支出有追蹤,但運營負載 — 本地團隊、履約、本地化成本 — 沒有放進模型。ROI 看起來比實際好。"
+        },
+        {
+          "title": "分不清在哪裡擴展、在哪裡砍。",
+          "body": "有些渠道加了預算,有些沒有。沒有跨渠道模型,團隊無法把值得擴展的渠道和該砍的渠道分開。"
+        }
+      ],
+      "stepsTitle": "MMM 合作怎麼展開",
+      "stepsIntro": "僅覆蓋復盤階段。基於上市後數據跑 Marketing Mix Modeling,讀出哪個渠道真的帶來了銷售 — 並把下一個預算決策說清楚。",
+      "steps": [
+        {
+          "title": "收集和標註上市後數據。",
+          "body": "把進入推進的渠道支出、銷售、流量、轉化和運營負載收集起來。把支出和時間線標註到同一個進入視窗,讓模型讀的是一個完整推進。"
+        },
+        {
+          "title": "跑 Marketing Mix Model。",
+          "body": "跨渠道建模 — 支出、媒體和運營變量 — 分離每個渠道對銷售的貢獻。輸出是跨渠道歸因讀數,不是單平台報告。"
+        },
+        {
+          "title": "讀出在哪裡擴展,給出下一個預算決策。",
+          "body": "把模型翻譯成建議:哪些渠道擴展、哪些持觀望、哪些砍。MMM 回答的是「下一步往哪裡投」— 運營成本和毛利假設全部攤開說清楚。"
+        }
+      ],
+      "deliverablesTitle": "合作結束後你拿到什麼",
+      "deliverablesIntro": "一個跨渠道 ROI 模型和一個可以辯護的下一預算決策。",
+      "deliverables": [
+        "跨進入推進渠道的 Marketing Mix Model",
+        "跨渠道歸因讀數(不是單平台報告)",
+        "各渠道對銷售的貢獻,逐渠道分離",
+        "運營成本納入 ROI 圖景",
+        "下一預算建議 — 擴展、持觀望、砍減,逐渠道",
+        "毛利和假設日誌,支撐建議"
+      ],
+      "fitWhenTitle": "什麼時候適合用 MMM",
+      "fitWhenIntro": "MMM 是上市後驗證層。在第一波推進之後跑,基於其他服務產生的數據。",
+      "fitWhen": {
+        "yesTitle": "適合用 MMM",
+        "yes": [
+          "第一波推進已做,有上市後數據可以建模。",
+          "渠道支出標註到同一個進入視窗。",
+          "需要跨渠道 ROI 讀數來定下一個預算。",
+          "想把值得擴展的渠道和該砍的渠道分開。"
+        ],
+        "noTitle": "不適合用 MMM",
+        "no": [
+          "產品還沒上線 — 用 NovoChoice 做上市前決策。",
+          "只需要單渠道投放 — 用新興媒體渠道。",
+          "需要本地人員和薪酬 — 用本地化。",
+          "需要一個社區共創的產品上線 — 用 GO。"
+        ]
+      },
+      "workflowTitle": "一個典型的合作長什麼樣",
+      "workflow": "從第一次對齊到下一個預算決策。路徑是數據收集和標註 → 跨渠道 Marketing Mix Modeling → 跨渠道 ROI 讀數和一份可以辯護的擴展/持觀望/砍減建議。",
+      "faqTitle": "常見問題",
+      "faq": [
+        {
+          "q": "MMM 跟平台歸因報告有什麼不同?",
+          "a": "平台報告各自搶功,互不對帳。MMM 從支出、媒體和運營變量建一個跨渠道模型,分離每個渠道對銷售的真實貢獻 — 數字加起來是一份真相。"
+        },
+        {
+          "q": "MMM 能不能告訴我產品整體是否盈利?",
+          "a": "不能直接回答。MMM 回答的是「下一步往哪裡投」— 哪些渠道擴展、哪些持觀望、哪些砍。整體是否盈利取決於運營成本和毛利假設,我們會攤開但不會認證為 P&L。"
+        },
+        {
+          "q": "需要多少上市後數據?",
+          "a": "足夠建模的量 — 通常是第一波推進的有效運行,渠道支出和時間線標註到同一個視窗。我們在一開始評估數據量;如果太薄,建模之前會提前說。"
+        },
+        {
+          "q": "MMM 跟其他服務什麼關係?",
+          "a": "MMM 是收口層。它跑的是進入推進產生的數據 — GO Drop、新興媒體投放、本地化成本 — 輸出下一預算決策,可以回過頭來驅動新一輪推進。"
+        }
+      ],
+      "primaryCta": "討論上市後 MMM",
+      "sideNote": "通常一個工作日內回覆。我們會在建模之前先做數據視窗的對齊。",
+      "relatedTitle": "其他服務"
     }
   },
   "companyPage": {
@@ -718,33 +1265,33 @@
     },
     "kicker": "公司",
     "title": "立足大灣區，服務中國品牌進入全球市場。",
-    "intro": "UCYX 把策略、設計、交付和回報復盤連成一條市場進入路徑，讓品牌知道為甚麼進入、怎麼進入、是否值得繼續。",
+    "intro": "UCYX 把策略、設計、交付、回報復盤連成一條市場進入路徑。品牌可清晰判斷:為何進入、如何進入、是否值得持續投入。",
     "logoLine": "來自中國大灣區的市場進入支持服務。",
-    "primaryCta": "聯絡 UCYX",
+    "primaryCta": "聯繫 UCYX",
     "secondaryCta": "查看服務",
     "cards": [
       {
         "label": "01",
         "title": "我們是誰",
-        "body": "UCYX 是市場進入全棧支持夥伴，不是單一媒體代理，也不是只交付軟件工具。"
+        "body": "UCYX 是市場進入全棧支持夥伴，不是單一媒體代理，也不是只交付軟體工具。"
       },
       {
         "label": "02",
-        "title": "我們組織甚麼",
+        "title": "我們組織什麼",
         "body": "我們把 NovoChoice 自研能力、精選生態資源和客戶具體進入決策組織在一起。"
       },
       {
         "label": "03",
-        "title": "我們重視甚麼",
-        "body": "更清楚的進入理由、更可靠的第一輪測試、更能落地的執行，以及更克制的 ROI 復盤。"
+        "title": "我們重視什麼",
+        "body": "進入理由要更清楚,第一輪測試要更可靠,執行要更落地,ROI 復盤聚焦核心指標。"
       }
     ],
     "principlesTitle": "UCYX 的工作方式",
     "principles": [
-      "先圍繞市場進入決策，而不是先賣一堆服務。",
-      "在早期不確定性高的地方，用 NovoChoice 降低判斷成本。",
-      "只有當媒體、渠道、本地營運或衡量資源服務於進入路徑時，才把它們納入。",
-      "生態相關表達保持克制，具體合作方式以項目為準。"
+      "以市場進入決策為起點,而非先羅列服務清單。",
+      "在缺乏市場驗證的環節,優先採用 NovoChoice 進行小範圍測試。",
+      "只有當媒體、渠道、本地運營或衡量資源服務於進入路徑時,才把它們納入。",
+      "生態相關表達保持克制,具體合作方式以項目為準。"
     ]
   }
 }
