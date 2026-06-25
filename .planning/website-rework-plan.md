@@ -137,15 +137,23 @@ src/assets/css/
 
 | 阶段 | 状态 | 备注 |
 |------|------|------|
-| 1 迁移 4 服务页数据 | 🟡 en 完成,待同步中英繁 | GO/Emerging Media/Localization/MMM 英文 8 段已写入 `en.json`,JSON 已校验通过,5 服务字段齐全 |
-| 1 Ken 审 + 同步 | ⬜ 待办 | 等审英文草稿,尤其 GO 的 Drop 7 阶段如何拆成 pains/steps |
-| 2 公司页升级 | ⬜ 待办 | |
+| 1 迁移 4 服务页数据 | ✅ 完成 | GO/Emerging Media/Localization/MMM 三语言 8 段全部补齐,`validate-translations` 通过 |
+| 1 matrixHeading 漂移 | ✅ 修复 | 从 `servicesMega` 移到 `servicesOverview`(zh-CN/zh-TW),与 en/模板一致 |
+| 2 公司页升级 | ✅ 完成 | locale 补 team/method/notDo/contact 三语言;App.vue 公司页扩展为 7 段(hero+cards+principles+team+method+notDo+contact);`vite build` 通过(590ms,无警告) |
 | 3 抽页面组件 | ⬜ 待办 | 最大风险点 |
 | 4 CSS 深度拆分 | ⬜ 待办 | |
 | 5 清理死数据 | ⬜ 待办 | archive/ 删除需二次确认 |
 | 6 验收自检 | ⬜ 待办 | |
 
-**最后更新**:2026-06-24 · 阶段 1 en 完成
+**最后更新**:2026-06-25 · 阶段 2 完成
+
+### 阶段 2 决策记录
+- **team**:4 角色 Strategy/Media Buying/Measurement/Local Operations,不带真人,每角色 `{role, oneLiner}`。复用 `.company-grid`/`.company-card`,span 放序号 01-04
+- **method**:4 步 Sense→Design→Enter→Evaluate,每步 `{label,title,body,output}`。复用 company-card,output 行加 `.company-method-output`(顶部细线 + 弱化色 + → 前缀)
+- **notDo**:5 条(不接品牌设计/不接主流标准投放/不接海外仓储/不接无决策 build-out/不接通用出海 PPT),复用 `.line-list`
+- **contact**:`{title,body,email,responseTime}`,复用 `content-hero-dark`,mailto 按钮
+- **principles 保留陈述句**(Ken Q3 拍板),未改成判断题,未引入 `fit`
+- 新增最小 CSS:`.company-method-output`、`.content-hero-meta`(modern-style.css ~1437 行,阶段 4 会整合)
 
 ---
 

@@ -1264,6 +1264,75 @@
       "Use NovoChoice where synthetic consumer testing can reduce early uncertainty.",
       "Bring in media, channel, local operations, or measurement resources only when they serve the entry path.",
       "Keep ecosystem language conservative until a specific collaboration model is confirmed."
-    ]
+    ],
+    "team": {
+      "title": "Who's on the desk",
+      "intro": "Four roles cover a market entry end to end. We don't list individuals — we list the seats that have to be filled for a push to be accountable.",
+      "members": [
+        {
+          "role": "Strategy",
+          "oneLiner": "Turns \"going overseas\" into a market path you can actually decide on."
+        },
+        {
+          "role": "Media Buying",
+          "oneLiner": "Turns the decision into channel moves that are buyable, testable, and trackable."
+        },
+        {
+          "role": "Measurement",
+          "oneLiner": "Turns channel moves into ROI signal that loops back to the decision."
+        },
+        {
+          "role": "Local Operations",
+          "oneLiner": "Turns the plan into people, contracts, and SOPs that work overseas."
+        }
+      ]
+    },
+    "method": {
+      "title": "How we work",
+      "intro": "Four stages, one accountable path. Each stage has a decision at the end, not just a deliverable.",
+      "steps": [
+        {
+          "label": "Sense",
+          "title": "Read the market before committing.",
+          "body": "Before any spend, we read the overseas market and concept. NovoChoice's synthetic consumers compare concepts; a Demand Validation Sprint captures community signal. The output is a market read, not a pitch.",
+          "output": "Market and concept read with a go / no-go"
+        },
+        {
+          "label": "Design",
+          "title": "Shape the entry around the decision.",
+          "body": "We turn the read into an entry design — which product, which audience, which channel, which local setup. Media, operations, and measurement resources come in only where they serve the path.",
+          "output": "Entry design scoped to the decision"
+        },
+        {
+          "label": "Enter",
+          "title": "Place the first push and stand up the layer.",
+          "body": "We execute the first entry push — a GO Drop, an Emerging Media placement, Localization setup, or a combination — and stand up the operating layer behind it. This is where the entry becomes real.",
+          "output": "First push live with an operating layer behind it"
+        },
+        {
+          "label": "Evaluate",
+          "title": "Review ROI before scaling.",
+          "body": "After the push, MMM models cross-channel ROI with operational cost folded in. The decision is explicit: which channels to scale, which to hold, which to cut — before more budget goes in.",
+          "output": "Cross-channel ROI read with a next-budget decision"
+        }
+      ]
+    },
+    "notDo": {
+      "title": "What we don't do",
+      "intro": "Naming the edges keeps the scope honest. If you need one of these, we'll point you elsewhere.",
+      "items": [
+        "Brand design and identity work — that's a design studio's job, not an entry desk's.",
+        "Commodity media buying on saturated mainstream channels (Google / Meta / TikTok Shop) as a standalone service — ROI compresses too fast.",
+        "Overseas warehousing and physical fulfillment — we coordinate with providers, we don't run the warehouse.",
+        "Pre-funded build-outs with no decision attached — we work backwards from a market entry decision, not forwards from a budget.",
+        "Generic \"going global\" consulting decks — every engagement starts from a specific entry decision."
+      ]
+    },
+    "contact": {
+      "title": "Start with the decision",
+      "body": "Tell us the market entry decision you're staring at. We'll say whether it's a NovoChoice, GO, Emerging Media, Localization, or MMM question — or something we don't do.",
+      "email": "hello@ucyx.com",
+      "responseTime": "Typical first reply within one working day."
+    }
   }
 }

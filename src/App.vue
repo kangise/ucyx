@@ -15,8 +15,40 @@ import megaDesignImage from './assets/images/mega-design-virtual-consumer-hd.png
 import megaEnterImage from './assets/images/mega-enter-channel-ecosystem-hd.png'
 import megaEvaluateImage from './assets/images/mega-evaluate-roi-dashboard-hd.png'
 import megaSenseImage from './assets/images/mega-sense-market-map-hd.png'
+import megaServicesOverview from './assets/images/hero-global-market-entry.webp'
+import caseGoImage from './assets/images/case-go.png'
 import novochoiceLogo from './assets/images/novochoice-logo.svg'
+import novochoiceHowImage from './assets/images/service-novochoice-how.png'
+import novochoiceDeliverImage from './assets/images/service-novochoice-deliver.png'
 import ucyxLogo from './assets/images/ucyx-logo.png'
+import partnerLogoNovochoice from './assets/images/novochoice-logo.svg'
+import partnerLogoGo from './assets/images/partners/go.png'
+import partnerLogoAaai from './assets/images/partners/aaai.png'
+import partnerLogoDeel from './assets/images/partners/deel.svg'
+import partnerLogoAnalyticedge from './assets/images/partners/analyticedge.png'
+import partnerLogoAccio from './assets/images/partners/accio.png'
+import partnerLogoShopify from './assets/images/partners/shopify.png'
+import serviceLogoGo from './assets/images/services/go.png'
+import aiLogoAccioWork from './assets/images/partners/accio.png'
+
+const partnerLogos = {
+  novochoice: partnerLogoNovochoice,
+  go: partnerLogoGo,
+  aaai: partnerLogoAaai,
+  deel: partnerLogoDeel,
+  analyticedge: partnerLogoAnalyticedge,
+  accio: partnerLogoAccio,
+  shopify: partnerLogoShopify
+}
+
+const serviceLogos = {
+  NovoChoice: novochoiceLogo,
+  GO: serviceLogoGo
+}
+
+const aiServiceLogos = {
+  'Accio Work': aiLogoAccioWork
+}
 import en from './locales/en.json'
 import zhCN from './locales/zh-CN.json'
 import zhTW from './locales/zh-TW.json'
@@ -43,7 +75,6 @@ const routePath = ref(window.location.pathname.replace(/\/$/, '') || '/')
 const mobileMenuOpen = ref(false)
 const languageMenuOpen = ref(false)
 const servicesMenuOpen = ref(false)
-const activeMegaIndex = ref(0)
 const painPointIndex = ref(0)
 const typedPainPoint = ref('')
 const activeWorkflowIndex = ref(0)
@@ -65,23 +96,24 @@ const isHomePage = computed(() => routePath.value === '/')
 const isSuccessStoriesPage = computed(() => routePath.value === '/success-stories')
 const isCompanyPage = computed(() => routePath.value === '/company')
 const servicePageRoutes = {
-  marketEntryStrategy: '/services/market-entry-strategy',
-  entryDesign: '/services/entry-design',
-  entryDelivery: '/services/entry-delivery',
-  entryEvaluation: '/services/entry-evaluation-roi'
+  novochoice: '/services/novochoice',
+  go: '/services/go',
+  emergingMedia: '/services/emerging-media',
+  localization: '/services/localization',
+  mmm: '/services/mmm'
 }
-const servicePageKeys = ['marketEntryStrategy', 'entryDesign', 'entryDelivery', 'entryEvaluation']
+const servicePageKeys = ['novochoice', 'go', 'emergingMedia', 'localization', 'mmm']
 const serviceRouteMap = {
-  [servicePageRoutes.marketEntryStrategy]: 'marketEntryStrategy',
-  [servicePageRoutes.entryDesign]: 'entryDesign',
-  [servicePageRoutes.entryDelivery]: 'entryDelivery',
-  [servicePageRoutes.entryEvaluation]: 'entryEvaluation'
+  [servicePageRoutes.novochoice]: 'novochoice',
+  [servicePageRoutes.go]: 'go',
+  [servicePageRoutes.emergingMedia]: 'emergingMedia',
+  [servicePageRoutes.localization]: 'localization',
+  [servicePageRoutes.mmm]: 'mmm'
 }
 const activeServicePageKey = computed(() => serviceRouteMap[routePath.value] || '')
 const isServicesPage = computed(() => routePath.value === '/services' || Boolean(activeServicePageKey.value))
 const serviceMegaItems = computed(() => t.value.servicesMega?.items || [])
-const activeMegaItem = computed(() => serviceMegaItems.value[activeMegaIndex.value] || serviceMegaItems.value[0] || {})
-const activeMegaImage = computed(() => serviceMegaImages[activeMegaIndex.value] || serviceMegaImages[0])
+const aiMegaItems = computed(() => t.value.servicesMega?.aiBlock?.items || [])
 const servicesOverviewPage = computed(() => t.value.servicesOverview || {})
 const activeServicePage = computed(() => {
   if (!activeServicePageKey.value) return null
@@ -97,6 +129,30 @@ const servicePageEntries = computed(() =>
 const servicePageRelated = computed(() =>
   servicePageEntries.value.filter((entry) => entry.key !== activeServicePageKey.value)
 )
+
+// Cursor-tracking radial gradient (1:1 replica of the reference video).
+// Each card gets one shade from a shuffled teal/green palette — same family,
+// per-card slight variation, random assignment per page load.
+const cardGlowPalette = [
+  'rgba(45, 212, 191, 0.85)',   // teal-400
+  'rgba(52, 211, 153, 0.85)',   // emerald-400
+  'rgba(34, 211, 238, 0.85)',   // sky-400
+  'rgba(20, 184, 166, 0.85)',   // teal-500
+  'rgba(16, 185, 129, 0.85)',   // emerald-500
+  'rgba(94, 234, 212, 0.85)',   // teal-300
+  'rgba(74, 222, 128, 0.85)',   // green-400
+  'rgba(6, 182, 212, 0.85)'     // cyan-500
+]
+const shuffledGlowColors = [...cardGlowPalette].sort(() => Math.random() - 0.5)
+const glowColorAt = (index) => shuffledGlowColors[index % shuffledGlowColors.length]
+
+const trackCardGlow = (event) => {
+  const el = event.currentTarget
+  if (!el) return
+  const rect = el.getBoundingClientRect()
+  el.style.setProperty('--gx', `${event.clientX - rect.left}px`)
+  el.style.setProperty('--gy', `${event.clientY - rect.top}px`)
+}
 const servicesHeroPage = computed(() => activeServicePage.value || servicesOverviewPage.value)
 const currentPageMeta = computed(() => {
   if (isCompanyPage.value && t.value.companyPage?.meta) return t.value.companyPage.meta
@@ -146,8 +202,6 @@ const activeEcosystemIndex = computed(() => {
 })
 
 const navItems = computed(() => [
-  { label: t.value.nav.novochoice, href: sectionHref('#novochoice') },
-  { label: t.value.nav.partnerNetwork, href: sectionHref('#partner-network') },
   { label: t.value.nav.company, href: '/company' },
   { label: t.value.nav.faq, href: sectionHref('#faq') }
 ])
@@ -246,8 +300,12 @@ function closeServicesMenu() {
   servicesMenuOpen.value = false
 }
 
-function setActiveMegaItem(index) {
-  activeMegaIndex.value = index
+function slugify(text) {
+  return String(text || '')
+    .toLowerCase()
+    .replace(/&/g, 'and')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/(^-|-$)/g, '')
 }
 
 function toggleServicesMenu() {
@@ -481,7 +539,6 @@ watch(currentLanguage, () => {
   clearEcosystemTimers()
   painPointIndex.value = 0
   activeWorkflowIndex.value = 0
-  activeMegaIndex.value = 0
   workflowQuestionIndex.value = 0
   ecosystemItemIndex.value = 0
   ecosystemTransitionEnabled.value = true
@@ -527,71 +584,79 @@ watch(currentLanguage, () => {
               @mouseenter="clearServicesMenuClose"
               @mouseleave="scheduleServicesMenuClose"
             >
-              <div class="services-mega-copy">
-                <h2>{{ t.servicesMega.title }}</h2>
-                <p>{{ t.servicesMega.body }}</p>
-                <a class="services-mega-inline-link" href="/services" @click="closeServicesMenu">
-                  {{ t.servicesMega.overviewCta }}
-                  <span aria-hidden="true">→</span>
-                </a>
+              <div class="services-mega-header">
+                <figure class="services-mega-figure" aria-hidden="true">
+                  <img :src="caseGoImage" alt="">
+                </figure>
+                <div class="services-mega-header-content">
+                  <h2>{{ t.servicesMega.title }}</h2>
+                  <p>{{ t.servicesMega.body }}</p>
+                  <a class="services-mega-inline-link" href="/services" @click="closeServicesMenu">
+                    {{ t.servicesMega.overviewCta }}
+                    <span aria-hidden="true">→</span>
+                  </a>
+                </div>
               </div>
 
-              <div class="services-mega-stage">
-                <div class="services-mega-tabs" aria-label="Market entry service paths">
+              <div class="services-mega-body">
+                <div class="services-mega-grid" aria-label="Market entry capabilities">
                   <a
                     v-for="(item, index) in serviceMegaItems"
                     :key="item.href"
-                    class="services-mega-tab"
-                    :class="{ active: index === activeMegaIndex }"
+                    class="services-mega-card"
                     :href="item.href"
-                    role="menuitem"
-                    @mouseenter="setActiveMegaItem(index)"
-                    @mouseover="setActiveMegaItem(index)"
-                    @pointerenter="setActiveMegaItem(index)"
-                    @focus="setActiveMegaItem(index)"
+                    :style="{ '--glow': glowColorAt(index) }"
+                    @mousemove="trackCardGlow"
                     @click="closeServicesMenu"
                   >
-                    <span class="mega-tab-copy">
-                      <strong>{{ item.verb }}</strong>
-                      <span>{{ item.title }}</span>
-                    </span>
+                    <div class="services-mega-card-header">
+                      <img
+                        v-if="serviceLogos[item.name]"
+                        class="services-mega-card-icon"
+                        :src="serviceLogos[item.name]"
+                        :alt="item.name"
+                        loading="lazy"
+                      />
+                      <div class="services-mega-card-titles">
+                        <h3>{{ item.name }}</h3>
+                      </div>
+                    </div>
+                    <p class="services-mega-card-body">{{ item.body }}</p>
+                    <div class="services-mega-capabilities">
+                      <ul>
+                        <li v-for="cap in item.capabilities" :key="cap">{{ cap }}</li>
+                      </ul>
+                    </div>
                   </a>
                 </div>
 
-                <div
-                  class="services-mega-preview"
-                  :class="`services-mega-preview--${activeMegaIndex + 1}`"
-                >
-                  <div class="mega-preview-header">
-                    <span class="mega-preview-route">{{ activeMegaItem.title }}</span>
-                    <img
-                      v-if="activeMegaItem.brand === 'NovoChoice'"
-                      class="mega-preview-logo"
-                      :src="novochoiceLogo"
-                      alt="NovoChoice"
+                <div class="services-mega-ai" v-if="t.servicesMega?.aiBlock">
+                  <div class="services-mega-ai-header">
+                    <span class="services-mega-ai-kicker">{{ t.servicesMega.aiBlock.kicker }}</span>
+                    <p class="services-mega-ai-body">{{ t.servicesMega.aiBlock.body }}</p>
+                  </div>
+                  <div class="services-mega-ai-grid">
+                    <div
+                      v-for="(item, index) in aiMegaItems"
+                      :key="item.name"
+                      class="services-mega-ai-card"
+                      :style="{ '--glow': glowColorAt(index + 5) }"
+                      @mousemove="trackCardGlow"
                     >
-                    <span v-else class="mega-preview-capability">{{ activeMegaItem.token }}</span>
-                  </div>
-
-                  <div class="mega-preview-main">
-                    <div class="mega-preview-copy">
-                      <h3>{{ activeMegaItem.previewTitle || activeMegaItem.body }}</h3>
-                      <p>{{ activeMegaItem.body }}</p>
-                      <div class="mega-preview-services">
-                        <span>{{ t.servicesMega.servicesLabel }}</span>
-                        <strong v-for="point in activeMegaItem.points" :key="point">{{ point }}</strong>
-                      </div>
+<div class="services-mega-ai-card-header">
+                    <img
+                      v-if="aiServiceLogos[item.name]"
+                      class="services-mega-ai-card-icon"
+                      :src="aiServiceLogos[item.name]"
+                      :alt="item.name"
+                      loading="lazy"
+                    />
+                    <div class="services-mega-ai-card-titles">
+                      <h4>{{ item.name }}</h4>
                     </div>
-
-                    <figure class="mega-preview-figure">
-                      <img :src="activeMegaImage" :alt="activeMegaItem.title">
-                    </figure>
                   </div>
-
-                  <div class="mega-preview-footer">
-                    <a class="services-mega-link services-mega-link--accent" :href="activeMegaItem.href" @click="closeServicesMenu">
-                      {{ t.servicesMega.serviceCta }}
-                    </a>
+                      <p class="services-mega-ai-card-body">{{ item.body }}</p>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -672,8 +737,8 @@ watch(currentLanguage, () => {
           :href="item.href"
           @click="closeMobileMenu"
         >
-          <span>{{ item.verb }}</span>
-          <strong>{{ item.title }}</strong>
+          <strong>{{ item.name }}</strong>
+          <span>{{ item.tag }}</span>
         </a>
       </div>
       <a v-for="item in navItems" :key="item.href" :href="item.href" @click="closeMobileMenu">{{ item.label }}</a>
@@ -704,7 +769,7 @@ watch(currentLanguage, () => {
 
     <main v-else-if="isServicesPage" id="top" class="content-page services-content-page">
       <section class="section-band content-hero content-hero-dark">
-        <div class="section-inner content-hero-grid">
+        <div class="section-inner">
           <div class="content-hero-copy">
             <span class="content-kicker">{{ servicesHeroPage.kicker }}</span>
             <h1>{{ servicesHeroPage.title }}</h1>
@@ -713,11 +778,6 @@ watch(currentLanguage, () => {
               <a class="button" :href="sectionHref('#contact')">{{ servicesHeroPage.primaryCta || t.hero.primaryCta }}</a>
               <a class="button button-secondary" href="/#solutions">{{ servicesHeroPage.secondaryCta || t.hero.secondaryCta }}</a>
             </div>
-          </div>
-          <div class="content-hero-panel" aria-hidden="true">
-            <span v-for="entry in servicePageEntries" :key="`hero-${entry.key}`">
-              {{ entry.verb }}
-            </span>
           </div>
         </div>
       </section>
@@ -730,13 +790,49 @@ watch(currentLanguage, () => {
             class="service-overview-card"
             :href="entry.href"
           >
-            <span>{{ entry.verb }}</span>
-            <h2>{{ entry.shortTitle }}</h2>
+            <div class="service-overview-card-header">
+              <span class="service-overview-mark">{{ entry.shortTitle.charAt(0) }}</span>
+              <div class="service-overview-titles">
+                <span class="service-overview-tag">{{ entry.tag }}</span>
+                <h2>{{ entry.shortTitle }}</h2>
+              </div>
+            </div>
             <p>{{ entry.cardBody }}</p>
             <ul class="line-list">
               <li v-for="item in entry.highlights" :key="item">{{ item }}</li>
             </ul>
+            <div class="service-overview-stages">
+              <span v-for="stage in entry.stages" :key="stage" class="stage-chip">{{ stage }}</span>
+            </div>
           </a>
+        </div>
+
+        <div class="section-inner services-matrix">
+          <div class="section-heading">
+            <span class="content-kicker">{{ t.servicesOverview.stagesLabel }} × {{ t.servicesOverview.servicesLabel }}</span>
+            <h2>{{ t.servicesOverview.matrixHeading || 'Where each capability applies.' }}</h2>
+          </div>
+          <div class="matrix-table-wrap">
+            <table class="matrix-table">
+              <thead>
+                <tr>
+                  <th></th>
+                  <th v-for="(label, key) in t.servicesOverview.stageLabels" :key="key">{{ label }}</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr v-for="(svc, key) in t.servicesOverview.matrix" :key="key">
+                  <td class="matrix-service">
+                    <strong>{{ svc.name }}</strong>
+                    <span>{{ svc.tag }}</span>
+                  </td>
+                  <td v-for="(label, stageKey) in t.servicesOverview.stageLabels" :key="stageKey" class="matrix-cell">
+                    <span v-if="svc.stages.includes(stageKey)" class="matrix-check" aria-label="applies">●</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </section>
 
@@ -745,24 +841,105 @@ watch(currentLanguage, () => {
           <div class="section-inner service-detail-layout">
             <article class="service-detail-main">
               <span class="content-kicker">{{ activeServicePage.summaryLabel }}</span>
-              <h2>{{ activeServicePage.answerTitle }}</h2>
-              <p>{{ activeServicePage.answerBody }}</p>
-              <div class="service-block-grid">
-                <article v-for="block in activeServicePage.blocks" :key="block.title" class="service-block">
-                  <h3>{{ block.title }}</h3>
-                  <p>{{ block.body }}</p>
-                  <ul class="line-list">
-                    <li v-for="item in block.items" :key="item">{{ item }}</li>
+              <p class="service-summary-body">{{ activeServicePage.summaryBody }}</p>
+
+              <section v-if="activeServicePage.pains && activeServicePage.pains.length" class="service-section">
+                <header class="service-section-heading">
+                  <h2>{{ activeServicePage.painsTitle }}</h2>
+                  <p v-if="activeServicePage.painsIntro">{{ activeServicePage.painsIntro }}</p>
+                </header>
+                <div class="service-pains">
+                  <article v-for="pain in activeServicePage.pains" :key="pain.title" class="service-pain">
+                    <h3>{{ pain.title }}</h3>
+                    <p>{{ pain.body }}</p>
+                  </article>
+                </div>
+              </section>
+
+              <section v-if="activeServicePage.steps && activeServicePage.steps.length" class="service-section">
+                <div class="service-section-head-grid">
+                  <header class="service-section-heading">
+                    <h2>{{ activeServicePage.stepsTitle }}</h2>
+                    <p v-if="activeServicePage.stepsIntro">{{ activeServicePage.stepsIntro }}</p>
+                  </header>
+                  <figure v-if="activeServicePageKey === 'novochoice'" class="service-section-figure">
+                    <img :src="novochoiceHowImage" alt="">
+                    <figcaption>{{ activeServicePage.stepsFigureCaption }}</figcaption>
+                  </figure>
+                </div>
+                <div class="service-how">
+                  <article v-for="(step, idx) in activeServicePage.steps" :key="step.title" class="service-how-step">
+                    <span class="service-how-num">{{ idx + 1 }}</span>
+                    <h3>{{ step.title }}</h3>
+                    <p>{{ step.body }}</p>
+                  </article>
+                </div>
+              </section>
+
+              <section v-if="activeServicePage.deliverables && activeServicePage.deliverables.length" class="service-section">
+                <div class="service-section-head-grid">
+                  <header class="service-section-heading">
+                    <h2>{{ activeServicePage.deliverablesTitle }}</h2>
+                    <p v-if="activeServicePage.deliverablesIntro">{{ activeServicePage.deliverablesIntro }}</p>
+                  </header>
+                  <figure v-if="activeServicePageKey === 'novochoice'" class="service-section-figure">
+                    <img :src="novochoiceDeliverImage" alt="">
+                    <figcaption>{{ activeServicePage.deliverablesFigureCaption }}</figcaption>
+                  </figure>
+                </div>
+                <div class="service-deliverables">
+                  <ul>
+                    <li v-for="item in activeServicePage.deliverables" :key="item">{{ item }}</li>
                   </ul>
-                </article>
-              </div>
+                </div>
+              </section>
+
+              <section v-if="(activeServicePage.fitWhen?.yes?.length || activeServicePage.fitWhen?.no?.length)" class="service-section">
+                <header class="service-section-heading">
+                  <h2>{{ activeServicePage.fitWhenTitle }}</h2>
+                  <p v-if="activeServicePage.fitWhenIntro">{{ activeServicePage.fitWhenIntro }}</p>
+                </header>
+                <div class="service-fitwhen">
+                  <div v-if="activeServicePage.fitWhen.yes && activeServicePage.fitWhen.yes.length" class="service-fitwhen-col service-fitwhen-yes">
+                    <h3>{{ activeServicePage.fitWhen.yesTitle || '适合' }}</h3>
+                    <ul>
+                      <li v-for="item in activeServicePage.fitWhen.yes" :key="item">{{ item }}</li>
+                    </ul>
+                  </div>
+                  <div v-if="activeServicePage.fitWhen.no && activeServicePage.fitWhen.no.length" class="service-fitwhen-col service-fitwhen-no">
+                    <h3>{{ activeServicePage.fitWhen.noTitle || '不适合' }}</h3>
+                    <ul>
+                      <li v-for="item in activeServicePage.fitWhen.no" :key="item">{{ item }}</li>
+                    </ul>
+                  </div>
+                </div>
+              </section>
+
+              <section v-if="activeServicePage.workflow" class="service-section">
+                <header class="service-section-heading">
+                  <h2>{{ activeServicePage.workflowTitle }}</h2>
+                </header>
+                <div class="service-workflow">
+                  <p>{{ activeServicePage.workflow }}</p>
+                </div>
+              </section>
+
+              <section v-if="activeServicePage.faq && activeServicePage.faq.length" class="service-section">
+                <header class="service-section-heading">
+                  <h2>{{ activeServicePage.faqTitle }}</h2>
+                </header>
+                <div class="service-faq">
+                  <article v-for="item in activeServicePage.faq" :key="item.q" class="service-faq-item">
+                    <h3 class="service-faq-q">{{ item.q }}</h3>
+                    <p class="service-faq-a">{{ item.a }}</p>
+                  </article>
+                </div>
+              </section>
             </article>
+
             <aside class="service-side-panel">
-              <strong>{{ activeServicePage.deliverablesTitle }}</strong>
-              <ul>
-                <li v-for="deliverable in activeServicePage.deliverables" :key="deliverable">{{ deliverable }}</li>
-              </ul>
               <a class="button" :href="sectionHref('#contact')">{{ activeServicePage.primaryCta }}</a>
+              <p v-if="activeServicePage.sideNote">{{ activeServicePage.sideNote }}</p>
             </aside>
           </div>
         </section>
@@ -774,8 +951,8 @@ watch(currentLanguage, () => {
             </div>
             <div class="service-related-grid">
               <a v-for="entry in servicePageRelated" :key="entry.key" :href="entry.href">
-                <span>{{ entry.verb }}</span>
                 <strong>{{ entry.shortTitle }}</strong>
+                <span>{{ entry.tag }}</span>
               </a>
             </div>
           </div>
@@ -820,6 +997,64 @@ watch(currentLanguage, () => {
           <ul class="line-list">
             <li v-for="principle in t.companyPage.principles" :key="principle">{{ principle }}</li>
           </ul>
+        </div>
+      </section>
+
+      <section v-if="t.companyPage.team" class="section-band section-muted">
+        <div class="section-inner">
+          <div class="section-heading">
+            <h2>{{ t.companyPage.team.title }}</h2>
+            <p v-if="t.companyPage.team.intro">{{ t.companyPage.team.intro }}</p>
+          </div>
+          <div class="company-grid">
+            <article v-for="(member, idx) in t.companyPage.team.members" :key="member.role" class="company-card">
+              <span>{{ String(idx + 1).padStart(2, '0') }}</span>
+              <h2>{{ member.role }}</h2>
+              <p>{{ member.oneLiner }}</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section v-if="t.companyPage.method" class="section-band">
+        <div class="section-inner">
+          <div class="section-heading">
+            <h2>{{ t.companyPage.method.title }}</h2>
+            <p v-if="t.companyPage.method.intro">{{ t.companyPage.method.intro }}</p>
+          </div>
+          <div class="company-grid">
+            <article v-for="step in t.companyPage.method.steps" :key="step.label" class="company-card">
+              <span>{{ step.label }}</span>
+              <h2>{{ step.title }}</h2>
+              <p>{{ step.body }}</p>
+              <p class="company-method-output">{{ step.output }}</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section v-if="t.companyPage.notDo" class="section-band section-muted">
+        <div class="section-inner company-principles">
+          <div class="section-heading">
+            <h2>{{ t.companyPage.notDo.title }}</h2>
+            <p v-if="t.companyPage.notDo.intro">{{ t.companyPage.notDo.intro }}</p>
+          </div>
+          <ul class="line-list">
+            <li v-for="item in t.companyPage.notDo.items" :key="item">{{ item }}</li>
+          </ul>
+        </div>
+      </section>
+
+      <section v-if="t.companyPage.contact" id="contact" class="section-band content-hero content-hero-dark">
+        <div class="section-inner content-hero-grid">
+          <div class="content-hero-copy">
+            <h2>{{ t.companyPage.contact.title }}</h2>
+            <p>{{ t.companyPage.contact.body }}</p>
+            <div class="section-actions">
+              <a class="button" :href="'mailto:' + t.companyPage.contact.email">{{ t.companyPage.contact.email }}</a>
+            </div>
+            <p class="content-hero-meta">{{ t.companyPage.contact.responseTime }}</p>
+          </div>
         </div>
       </section>
     </main>
@@ -1040,47 +1275,12 @@ watch(currentLanguage, () => {
         </div>
       </section>
 
-      <section id="partner-network" class="section-band ecosystem-section">
-        <div class="section-inner">
-          <div class="section-heading">
-            <h2>{{ t.partnerNetwork.title }}</h2>
-            <p>{{ t.partnerNetwork.body }}</p>
-          </div>
-          <div class="ecosystem-carousel" :aria-label="t.partnerNetwork.label">
-            <div class="ecosystem-panel">
-              <div
-                class="ecosystem-track"
-                :class="{ 'ecosystem-track--no-transition': !ecosystemTransitionEnabled }"
-                :style="{ '--ecosystem-index': ecosystemItemIndex }"
-              >
-                <article
-                  v-for="(item, index) in ecosystemLoopItems"
-                  :key="`${item.name}-${index}`"
-                  class="ecosystem-item"
-                >
-                  <span class="ecosystem-token" aria-hidden="true">{{ item.token }}</span>
-                  <strong>{{ item.name }}</strong>
-                  <p>{{ item.description }}</p>
-                </article>
-              </div>
-            </div>
-            <div class="ecosystem-progress" :aria-label="t.partnerNetwork.controlsLabel">
-              <button
-                v-for="(item, index) in ecosystemItems"
-                :key="`ecosystem-${item.name}`"
-                type="button"
-                :class="{ active: index === activeEcosystemIndex }"
-                :aria-label="`${t.partnerNetwork.groupLabel} ${index + 1}: ${item.name}`"
-                @click="selectEcosystemItem(index)"
-              ></button>
-            </div>
-          </div>
-          <div class="partner-cta">
-            <p>{{ t.partnerNetwork.note }}</p>
-            <a class="button button-secondary" href="#contact">{{ t.partnerNetwork.cta }}</a>
-          </div>
-        </div>
-      </section>
+      <!--
+        HIDDEN 2026-06-24: Service ecosystem coverage section
+        <section id="partner-network" class="section-band ecosystem-section">
+          ... (full ecosystem carousel block) ...
+        </section>
+      -->
 
       <section id="faq" class="section-band section-dark faq-section">
         <div class="section-inner faq-layout">
@@ -1111,7 +1311,6 @@ watch(currentLanguage, () => {
             <a class="button" :href="contactHref">
               {{ t.finalCta.primaryCta }}
             </a>
-            <a class="button button-secondary" href="#partner-network">{{ t.finalCta.secondaryCta }}</a>
           </div>
         </div>
       </section>
