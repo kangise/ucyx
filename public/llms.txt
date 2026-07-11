@@ -1,42 +1,46 @@
 # UCYX
 
-> UCYX is a full-stack market entry support partner for Chinese brands going overseas.
+> UCYX helps Chinese brands decide, validate, and deliver overseas market entry.
 
-UCYX helps Chinese brands decide where to enter, design the first market entry test, coordinate entry delivery, and evaluate ROI before scaling.
+UCYX starts from a specific market entry decision. The work connects market judgment, entry design, first execution, and ROI review so each investment has a clear reason to continue, adjust, or stop.
 
-## Primary audience
+## Who UCYX supports
 
-- Chinese brands with real products, supply chain capability, or cross-border sales momentum.
-- Factory-backed brands preparing their first systematic overseas market entry.
-- Cross-border sellers moving from marketplace sales into brand-led growth.
-- Teams already spending on media, creators, or agencies that need clearer ROI review.
+- Chinese brands deciding which overseas market to enter.
+- Teams validating a product, audience, value proposition, or first market test.
+- Brands preparing the first coordinated channel and local operating move.
+- Teams reviewing whether the first entry push is worth scaling.
 
-## Service path
+## Market entry path
 
-1. Market Entry Strategy: target market, category, subcategory, and entry priority assessment.
-2. Entry Design: product concept, offer, positioning, survey, and creative testing before larger spend.
-3. Entry Delivery: coordination across media, creators, channel service providers, and local operations.
-4. Entry Evaluation & ROI: attribution, channel quality, market feedback, ROI review, and optimization roadmap.
+1. Decide: compare markets, category opportunity, concepts, and entry timing.
+2. Design: turn demand signals into a testable product, audience, proposition, and first-entry plan.
+3. Enter: coordinate channels, content, people, and local operations around the agreed plan.
+4. Review: read channel results, sales performance, and operating cost together to decide scale, hold, or cut.
 
-## NovoChoice
+## Capabilities
 
-NovoChoice is a UCYX-built synthetic consumer AI capability in private beta. It supports product concept, offer, positioning, and marketing message tests before larger market entry spend. Product details are available at https://novochoice.com.
+- NovoChoice: pre-entry market, concept, proposition, pricing, and readiness validation.
+- GO: community-backed demand validation and first-entry design.
+- Emerging Media: first acquisition tests in channels that fit the category.
+- Localization: local people, employment, and operating setup for entry.
+- Marketing Mix Modeling: cross-channel ROI review for the next-budget decision.
 
-## Ecosystem language
-
-UCYX may work around media, commerce, operations, AI, research, and measurement ecosystems when a market entry path needs those capabilities. Ecosystem references describe capability areas; specific collaboration models vary by market, channel, and client need.
+Capabilities are introduced only when they serve the current market entry stage. The actual provider and responsibility model are named in each engagement scope.
 
 ## Contact
 
 Business development email: services@ucyx.com
 
+A useful first message includes the company and product, target market, current stage, key decision, and desired start timing.
+
 ## Useful URLs
 
 - Website: https://ucyx.com/
-- Services overview: https://ucyx.com/services
-- Market Entry Strategy: https://ucyx.com/services/market-entry-strategy
-- Entry Design: https://ucyx.com/services/entry-design
-- Entry Delivery: https://ucyx.com/services/entry-delivery
-- Entry Evaluation & ROI: https://ucyx.com/services/entry-evaluation-roi
-- Company: https://ucyx.com/company
-- FAQ: https://ucyx.com/#faq
+- Market entry path: https://ucyx.com/#service-paths
+- NovoChoice: https://ucyx.com/services/novochoice
+- GO: https://ucyx.com/services/go
+- Emerging Media: https://ucyx.com/services/emerging-media
+- Localization: https://ucyx.com/services/localization
+- Marketing Mix Modeling: https://ucyx.com/services/mmm
+- Contact: https://ucyx.com/contact

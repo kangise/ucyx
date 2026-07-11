@@ -1,11 +1,11 @@
 {
   "name": "UCYX - Market Entry Support for Chinese Brands",
   "short_name": "UCYX",
-  "description": "Full-stack market entry support for Chinese brands going overseas",
+  "description": "Market judgment, entry design, first execution, and ROI review for Chinese brands entering overseas markets",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#00a651",
+  "theme_color": "#087344",
   "icons": [
     {
       "src": "/favicon.svg?v=ucyx-bars-v2",

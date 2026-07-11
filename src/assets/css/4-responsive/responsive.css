@@ -27,6 +27,10 @@
     gap: 32px;
   }
 
+  .services-overview-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
   .entry-map-shell {
     grid-template-columns: 1fr;
   }
@@ -103,21 +107,29 @@
     right: 0;
     display: grid;
     gap: 4px;
+    max-height: calc(100svh - var(--header-height));
+    overflow-y: auto;
     border-bottom: 1px solid var(--color-gray-200);
     background: var(--color-white);
     padding: 18px;
+    opacity: 0;
+    pointer-events: none;
     transform: translateY(-120%);
-    transition: transform 180ms ease;
+    visibility: hidden;
+    transition: opacity 180ms ease, transform 180ms ease, visibility 180ms ease;
   }
 
   .mobile-nav.open {
+    opacity: 1;
+    pointer-events: auto;
     transform: translateY(0);
+    visibility: visible;
   }
 
   .mobile-nav a {
     border-radius: var(--radius);
     color: var(--color-ink);
-    font-weight: 760;
+    font-weight: 700;
     padding: 13px 12px;
   }
 
@@ -150,14 +162,14 @@
     color: var(--color-accent-dark);
     font-family: var(--font-display);
     font-size: 20px;
-    font-weight: 760;
+    font-weight: 700;
     line-height: 1;
   }
 
   .mobile-services-list a strong {
     color: var(--color-ink);
     font-size: 12px;
-    font-weight: 760;
+    font-weight: 700;
     line-height: 1.2;
   }
 
@@ -302,6 +314,18 @@
   .hero-copy {
     width: 100%;
     max-width: calc(100vw - 36px);
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-copy > * {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .hero-copy h1 {
+    overflow-wrap: anywhere;
+    text-wrap: balance;
   }
 
   .hero-actions,
@@ -309,6 +333,11 @@
   .section-actions {
     align-items: stretch;
     flex-direction: column;
+  }
+
+  .hero-actions .button {
+    max-width: 100%;
+    white-space: normal;
   }
 
   .novochoice-compact {
@@ -471,7 +500,7 @@
 
   .ecosystem-panel {
     min-height: 300px;
-    border-radius: 18px;
+    border-radius: var(--radius-lg);
   }
 
   .ecosystem-track {
@@ -549,6 +578,10 @@
     max-width: 100%;
   }
 
+  .success-status {
+    padding: 22px;
+  }
+
   .mobile-services-list {
     grid-template-columns: 1fr;
   }
@@ -559,4 +592,131 @@
     gap: 38px;
   }
 
+}
+/* Text containment safety net.
+   Balanced display copy must remain inside its current grid or flex cell. */
+:where(
+  .hero-layout > *,
+  .hero-copy,
+  .content-hero-grid > *,
+  .content-hero-copy,
+  .audience-layout > *,
+  .audience-heading,
+  .cta-panel,
+  .section-heading,
+  .service-detail-layout > *,
+  .service-detail-main,
+  .service-section,
+  .service-section-head-grid,
+  .service-section-heading,
+  .service-pains,
+  .service-how,
+  .service-workflow,
+  .service-faq,
+  .service-side-panel,
+  .company-grid > *,
+  .company-card,
+  .service-overview-card-header > *,
+  .service-overview-titles
+) {
+  min-width: 0;
+  max-width: 100%;
+}
+
+:where(
+  .service-detail-main > *,
+  .service-section > *,
+  .service-section-head-grid > *,
+  .service-pains > *,
+  .service-how > *,
+  .service-how-step > *,
+  .service-faq > *,
+  .company-card > *,
+  .service-overview-titles > *
+) {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.hero-copy > h1 {
+  width: 100%;
+  max-width: min(980px, 100%);
+  overflow-wrap: anywhere;
+}
+
+.hero-copy > .hero-subtitle {
+  width: 100%;
+  max-width: min(760px, 100%);
+  overflow-wrap: anywhere;
+}
+
+:where(.content-hero-copy, .audience-heading, .cta-panel, .section-heading)
+  > :is(h1, h2, h3, p) {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.service-detail-main > .service-section,
+.service-section-head-grid,
+.service-pains,
+.service-how,
+.service-workflow,
+.service-faq {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.service-detail-main > p {
+  width: 100%;
+  max-width: min(860px, 100%);
+  overflow-wrap: anywhere;
+}
+
+.service-section-heading {
+  width: 100%;
+  max-width: min(720px, 100%);
+}
+
+:where(
+  .service-section-heading,
+  .service-pain,
+  .service-how-step,
+  .service-workflow,
+  .service-faq-item,
+  .service-side-panel,
+  .company-card
+) > :is(h2, h3, p, strong) {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.service-pains,
+.service-how {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.service-how-step {
+  grid-template-columns: 36px minmax(0, 1fr);
+}
+
+.service-overview-titles {
+  flex: 1 1 auto;
+}
+
+.service-overview-titles > h2 {
+  width: 100%;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 860px) {
+  .service-pains,
+  .service-how {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
