@@ -663,9 +663,14 @@ html:lang(en) .home-page .v2-hero h1 > span {
   .home-page .deliverable-item,
   .home-page .deliverable-item:nth-child(even) {
     min-height: 0;
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto;
-    grid-template-areas: 'number' 'title' 'copy' 'visual';
+    grid-template-areas: 'title' 'services' 'copy' 'visual';
+  }
+
+  .home-page .deliverable-item > * {
+    width: 100%;
+    min-width: 0;
   }
 
   .home-page .deliverable-item > span {
