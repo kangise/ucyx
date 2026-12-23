@@ -1,0 +1,152 @@
+/* Temporary under-construction page. Replaces the full site styles while the
+   other pages are disconnected. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: var(--color-gray-050);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.uc-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100svh;
+  max-width: var(--section-max);
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+.uc-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.uc-logo {
+  display: block;
+  width: 132px;
+  height: auto;
+}
+
+.uc-lang {
+  display: flex;
+  gap: 4px;
+}
+
+.uc-lang button {
+  min-width: 40px;
+  padding: 6px 10px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-full);
+  background: none;
+  color: var(--color-gray-500);
+  font: 600 13px/1 var(--font-sans);
+  cursor: pointer;
+}
+
+.uc-lang button:hover {
+  color: var(--color-ink);
+}
+
+.uc-lang button.active {
+  border-color: var(--color-gray-200);
+  background: var(--color-white);
+  color: var(--color-ink);
+}
+
+.uc-lang button:focus-visible,
+.uc-contact a:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.uc-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 760px;
+  padding: 72px 0;
+}
+
+.uc-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-accent-dark);
+  font: 600 13px/1.4 var(--font-sans);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.uc-status::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-accent);
+}
+
+.uc-main h1 {
+  margin: 20px 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(34px, 6vw, 64px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.uc-main p {
+  margin: 24px 0 0;
+  max-width: 600px;
+  color: var(--color-gray-700);
+  font-size: clamp(17px, 2vw, 20px);
+  line-height: 1.6;
+}
+
+.uc-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 16px;
+  margin-top: 48px;
+  padding-top: 24px;
+  border-top: 1px solid var(--color-gray-200);
+}
+
+.uc-contact span {
+  color: var(--color-gray-500);
+  font-size: 15px;
+}
+
+.uc-contact a {
+  color: var(--color-ink);
+  font-size: clamp(18px, 2.4vw, 22px);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 2px solid var(--color-accent);
+}
+
+.uc-contact a:hover {
+  color: var(--color-accent-dark);
+}
+
+.uc-footer {
+  color: var(--color-gray-500);
+  font-size: 13px;
+}

@@ -1,30 +1,13 @@
 {
   "redirects": [
-    {
-      "source": "/services",
-      "destination": "/#service-paths",
-      "permanent": true
-    },
-    {
-      "source": "/company",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/market-entry-services.html",
-      "destination": "/#service-paths",
-      "permanent": true
-    },
-    {
-      "source": "/company-profile.html",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/faq.html",
-      "destination": "/#faq",
-      "permanent": true
-    }
+    { "source": "/services", "destination": "/", "permanent": false },
+    { "source": "/services/:path*", "destination": "/", "permanent": false },
+    { "source": "/contact", "destination": "/", "permanent": false },
+    { "source": "/success-stories", "destination": "/", "permanent": false },
+    { "source": "/company", "destination": "/", "permanent": false },
+    { "source": "/market-entry-services.html", "destination": "/", "permanent": false },
+    { "source": "/company-profile.html", "destination": "/", "permanent": false },
+    { "source": "/faq.html", "destination": "/", "permanent": false }
   ],
   "rewrites": [
     {

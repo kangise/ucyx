@@ -1,46 +1,12 @@
 # UCYX
 
-> UCYX helps Chinese brands decide, validate, and deliver overseas market entry.
+> UCYX provides end-to-end solutions for brands going global.
 
-UCYX starts from a specific market entry decision. The work connects market judgment, entry design, first execution, and ROI review so each investment has a clear reason to continue, adjust, or stop.
+UCYX helps brands take their business overseas, from choosing the right market to launching and growing there.
 
-## Who UCYX supports
-
-- Chinese brands deciding which overseas market to enter.
-- Teams validating a product, audience, value proposition, or first market test.
-- Brands preparing the first coordinated channel and local operating move.
-- Teams reviewing whether the first entry push is worth scaling.
-
-## Market entry path
-
-1. Decide: compare markets, category opportunity, concepts, and entry timing.
-2. Design: turn demand signals into a testable product, audience, proposition, and first-entry plan.
-3. Enter: coordinate channels, content, people, and local operations around the agreed plan.
-4. Review: read channel results, sales performance, and operating cost together to decide scale, hold, or cut.
-
-## Capabilities
-
-- NovoChoice: pre-entry market, concept, proposition, pricing, and readiness validation.
-- GO: community-backed demand validation and first-entry design.
-- Emerging Media: first acquisition tests in channels that fit the category.
-- Localization: local people, employment, and operating setup for entry.
-- Marketing Mix Modeling: cross-channel ROI review for the next-budget decision.
-
-Capabilities are introduced only when they serve the current market entry stage. The actual provider and responsibility model are named in each engagement scope.
+The full website is under construction.
 
 ## Contact
 
-Business development email: services@ucyx.com
-
-A useful first message includes the company and product, target market, current stage, key decision, and desired start timing.
-
-## Useful URLs
-
-- Website: https://ucyx.com/
-- Market entry path: https://ucyx.com/#service-paths
-- NovoChoice: https://ucyx.com/services/novochoice
-- GO: https://ucyx.com/services/go
-- Emerging Media: https://ucyx.com/services/emerging-media
-- Localization: https://ucyx.com/services/localization
-- Marketing Mix Modeling: https://ucyx.com/services/mmm
-- Contact: https://ucyx.com/contact
+- Email: services@ucyx.com
+- Company: UCYX LIMITED

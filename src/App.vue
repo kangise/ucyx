@@ -1,60 +1,41 @@
 <script setup>
-import { computed, onMounted, onUnmounted } from 'vue'
+// Temporary: the site serves only the under-construction page.
+// The previous pages (HomePage, ServicesPage, SuccessStoriesPage, ContactPage,
+// SiteHeader, SiteFooter) are kept in src/components but disconnected here.
+// Any path renders this page; vercel.json redirects the old page URLs to "/".
+import { onMounted, onUnmounted } from 'vue'
 import { useLanguage } from './composables/useLanguage'
-import { useSiteContent } from './composables/useSiteContent'
-import { serviceRouteMap } from './composables/useSiteData'
-import SiteHeader from './components/SiteHeader.vue'
-import SiteFooter from './components/SiteFooter.vue'
-import HomePage from './components/HomePage.vue'
-import ServicesPage from './components/ServicesPage.vue'
-import SuccessStoriesPage from './components/SuccessStoriesPage.vue'
-import ContactPage from './components/ContactPage.vue'
+import UnderConstructionPage from './components/UnderConstructionPage.vue'
 
-const { t, currentLanguage, setLanguage, onLanguageChange } = useLanguage()
-const { content } = useSiteContent()
+const { currentLanguage, setLanguage, onLanguageChange } = useLanguage()
 
-const initialRoutePath = window.location.pathname.replace(/\/$/, '') || '/'
-if (initialRoutePath === '/services') {
-  window.history.replaceState(null, '', '/' + window.location.search + '#service-paths')
-} else if (initialRoutePath === '/company') {
-  window.history.replaceState(null, '', '/' + window.location.search)
+const meta = {
+  en: {
+    title: 'UCYX | End-to-end solutions for brands going global',
+    description: 'UCYX helps brands take their business overseas, from choosing the right market to launching and growing there.'
+  },
+  'zh-CN': {
+    title: 'UCYX | 品牌出海全链路解决方案',
+    description: 'UCYX 帮助品牌走向海外，从选择市场，到落地执行与持续增长。'
+  },
+  'zh-TW': {
+    title: 'UCYX | 品牌出海全鏈路解決方案',
+    description: 'UCYX 協助品牌走向海外，從選擇市場，到落地執行與持續增長。'
+  }
 }
 
-const routePath = computed(() => window.location.pathname.replace(/\/$/, '') || '/')
-const isHomePage = computed(() => routePath.value === '/')
-const isServicesPage = computed(() => Boolean(serviceRouteMap[routePath.value]))
-const isEvidencePage = computed(() => routePath.value === '/success-stories')
-const isContactPage = computed(() => routePath.value === '/contact')
-
-const currentPageMeta = computed(() => {
-  const activeServiceKey = serviceRouteMap[routePath.value]
-  if (activeServiceKey && t.value.servicePages?.[activeServiceKey]?.meta) {
-    return t.value.servicePages[activeServiceKey].meta
-  }
-  if (isServicesPage.value) return content.value.meta.services
-  if (isEvidencePage.value) return content.value.meta.evidence
-  if (isContactPage.value) return content.value.meta.contact
-  return content.value.meta.home
-})
-
 function updatePageMeta() {
-  const meta = currentPageMeta.value
-  const pageUrl = 'https://ucyx.com' + (routePath.value === '/' ? '/' : routePath.value)
-  document.title = meta.title
-
+  const { title, description } = meta[currentLanguage.value] || meta.en
+  document.title = title
   const selectors = [
-    ['meta[name="description"]', 'content', meta.description],
-    ['meta[property="og:title"]', 'content', meta.title],
-    ['meta[property="og:description"]', 'content', meta.description],
-    ['meta[property="og:url"]', 'content', pageUrl],
-    ['meta[name="twitter:title"]', 'content', meta.title],
-    ['meta[name="twitter:description"]', 'content', meta.description],
-    ['link[rel="canonical"]', 'href', pageUrl]
+    ['meta[name="description"]', description],
+    ['meta[property="og:title"]', title],
+    ['meta[property="og:description"]', description],
+    ['meta[name="twitter:title"]', title],
+    ['meta[name="twitter:description"]', description]
   ]
-
-  for (const [selector, attribute, value] of selectors) {
-    const element = document.querySelector(selector)
-    if (element && value) element.setAttribute(attribute, value)
+  for (const [selector, value] of selectors) {
+    document.querySelector(selector)?.setAttribute('content', value)
   }
 }
 
@@ -71,14 +52,5 @@ onUnmounted(() => {
 </script>
 
 <template>
-  <div class="site-shell">
-    <SiteHeader :isHomePage="isHomePage" />
-
-    <ServicesPage v-if="isServicesPage" :routePath="routePath" />
-    <SuccessStoriesPage v-else-if="isEvidencePage" />
-    <ContactPage v-else-if="isContactPage" />
-    <HomePage v-else />
-
-    <SiteFooter :isHomePage="isHomePage" />
-  </div>
+  <UnderConstructionPage />
 </template>
